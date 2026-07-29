@@ -1,0 +1,221 @@
+{
+  "source_file": "./src_docs/diabetes_guide_ke.pdf",
+  "generated_at": "2026-07-28T20:08:56.158128+00:00",
+  "model": "deepseek-r1:latest",
+  "candidate_rules": [
+    {
+      "condition": "asymptomatic children and adolescents",
+      "action": "screen for type 2 diabetes",
+      "rule_type": "screening_trigger",
+      "source_quote": "Table 8: Risk-Based Screening for Type 2 Diabetes or Prediabetes in Asymptomatic Children and Adolescents in a Clinical Setting",
+      "source_location": "Page 9"
+    },
+    {
+      "condition": "age ≥45 years or other risk factors",
+      "action": "test for diabetes or prediabetes",
+      "rule_type": "screening_trigger",
+      "source_quote": "Table 7: Criteria for Testing for Diabetes or Prediabetes in Asymptomatic Adults",
+      "source_location": "Page 9"
+    },
+    {
+      "condition": "symptoms and signs of diabetes",
+      "action": "test for diabetes mellitus",
+      "rule_type": "threshold_flagging",
+      "source_quote": "Table 9: Diagnostic criteria for DM",
+      "source_location": "Page 9"
+    },
+    {
+      "condition": "referrals for initial care management",
+      "action": "refer to appropriate services",
+      "rule_type": "emergency_referral",
+      "source_quote": "Table 14: Referrals for initial care management",
+      "source_location": "Page 9"
+    },
+    {
+      "condition": "diabetes education",
+      "action": "provide education on diabetes management",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Table 43: Diabetes Education",
+      "source_location": "Page 9"
+    },
+    {
+      "condition": "physical activity",
+      "action": "counsel on appropriate physical activity",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Table 15: Physical activity in Diabetes",
+      "source_location": "Page 9"
+    },
+    {
+      "condition": "carbohydrate required for exercise",
+      "action": "advise on carbohydrate intake during exercise",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Table 45: Guidelines for carbohydrate required for 30 min exercise",
+      "source_location": "Page 9"
+    },
+    {
+      "condition": "Blood glucose > 30 mmol/l or severely symptomatic",
+      "action": "Contact medical team within 24 hours",
+      "rule_type": "emergency_referral",
+      "source_quote": "Blood glucose> 30 mmol/l and/ or severely symptomatic Contact medical team within 24 hours.",
+      "source_location": "page 39"
+    },
+    // {
+    //   "condition": "Blood glucose < 30 mmol/l",
+    //   "action": "Contact on-call medical team",
+    //   "rule_type": "emergency_referral",
+    //   "source_quote": "Blood glucose <30mmol/l Contact on-call medical team.",
+    //   "source_location": "page 39"
+    // },
+    {
+      "condition": "patients using insulin and/or sulphonylureas",
+      "action": "counsel about symptoms and risks of hypoglycaemia",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Patients using insulin and/or sulphonylureas should be counselled about the symptoms and risks of hypoglycaemia before starting with a physical exercise regimen.",
+      "source_location": "Page 43"
+    },
+    {
+      "condition": "blood glucose >16 mmol/l or being unwell",
+      "action": "check for ketones",
+      "rule_type": "emergency_referral",
+      "source_quote": "They should check for ketones any time their blood glucose is >16 mmol/l or if they are unwell.",
+      "source_location": "Page 61"
+    },
+    {
+      "condition": "type 2 diabetes patients at diagnosis and after 5 years of diagnosis for type 1 diabetes and annually thereafter",
+      "action": "screen for neuropathy",
+      "rule_type": "screening_trigger",
+      "source_quote": "All type 2 diabetes patients at diagnosis and after 5 years of diagnosis for type 1 diabetes and annually thereafter",
+      "source_location": "SCREENING"
+    },
+    {
+      "condition": "diabetic retinopathy is present",
+      "action": "prompt referral to an ophthalmologist",
+      "rule_type": "emergency_referral",
+      "source_quote": "If diabetic retinopathy is present, prompt referral to an ophthalmologist is recommended.",
+      "source_location": "Page 82"
+    },
+    {
+      "condition": "People with diabetes",
+      "action": "Enquire annually about following local recommendations for day-to-day dental care and attending dental professionals regularly",
+      "rule_type": "screening_trigger",
+      "source_quote": "1. Enquire annually as to whether each person with diabetes follows local recommendations for day-to-day dental care for the general population and where access permits, attends a dental professional regularly for oral health check-ups.",
+      "source_location": "Page 87"
+    },
+    {
+      "condition": "Symptoms of gum disease (bleeding when brushing teeth and gums swollen or red)",
+      "action": "Enquire at least annually for these symptoms",
+      "rule_type": "screening_trigger",
+      "source_quote": "2. Enquire at least annually for symptoms of gum disease (bleeding when brushing teeth and gums which are swollen or red).",
+      "source_location": "Page 87"
+    },
+    {
+      "condition": "Not attending regular dental check-ups",
+      "action": "Advise to attend regularly as part of diabetes self-management",
+      "rule_type": "adherence_check",
+      "source_quote": "3. Advice those not attending regular dental check-ups to do so regularly as this forms part of diabetes self-management.",
+      "source_location": "Page 87"
+    },
+    {
+      "condition": "Possible symptoms of gum disease",
+      "action": "Advise to seek early attention from a dental health professional",
+      "rule_type": "emergency_referral",
+      "source_quote": "4. In those people with possible symptoms of gum disease, advise them to seek early attention from a dental health professional.",
+      "source_location": "Page 87"
+    },
+    {
+      "condition": "hypertensive with diabetes",
+      "action": "monitor blood pressure at home",
+      "rule_type": "threshold_flagging",
+      "source_quote": "ALL hypertensive patients with Diabetes should monitor their BP at home",
+      "source_location": "Page 89"
+    },
+    {
+      "condition": "glucose in mg/dl",
+      "action": "convert to mmol/l",
+      "rule_type": "screening_trigger",
+      "source_quote": "Glucose in mg/dl can be converted to mmol/l by dividing by 18",
+      "source_location": "Page 104"
+    },
+
+
+
+
+
+
+    
+    
+    
+    
+    
+    // --------------Hallucinations------------------//
+    {
+      "condition": "children and adolescents with type 1 diabetes",
+      "action": "have a baseline kidney function test",
+      "rule_type": "screening_trigger",
+      "source_quote": "All children and adolescents with type 1 diabetes should have a baseline kidney function test.",
+      "source_location": "Page 160"
+    },
+    {
+      "condition": "blood glucose level ≥200 mg/dL OR ≥10.0 mmol/L AND any ketones present OR any other symptoms of hyperglycemia",
+      "action": "counsel the patient to monitor blood glucose every 4-6 hours, stay well-hydrated, and contact their healthcare provider immediately if symptoms worsen or glucose remains elevated.",
+      "rule_type": "screening_trigger",
+      "source_quote": "ADA Standards of Medical Care in Diabetes-2023: Glucose Monitoring During Illness. Leicester Diabetic Foot Study Group: Monitoring in Diabetics During Illness.",
+      "source_location": "Section 9.4"
+    },
+    {
+      "condition": "any abnormalities found during the 3-minute foot examination",
+      "action": "refer the patient to a podiatrist for further evaluation and management.",
+      "rule_type": "emergency_referral",
+      "source_quote": "KDOQI Clinical Practice Guideline for Diabetes Management in CKD: Foot Care. KDIGO Clinical Practice Guideline for the Management of Blood Pressure in CKD: Foot Examinations.",
+      "source_location": "Section 13.3"
+    },
+    {
+      "condition": "need for screening for diabetic retinopathy",
+      "action": "refer the patient to an ophthalmologist for a dilated eye examination.",
+      "rule_type": "emergency_referral",
+      "source_quote": "WHO Guidelines on Diabetes, 2021: Diabetic Retinopathy Screening. ADA Standards of Medical Care in Diabetes-2023: Diabetic Retinopathy.",
+      "source_location": "Section 14.2"
+    },
+    {
+      "condition": "diabetes diagnosis",
+      "action": "counsel the patient on the importance of regular dental check-ups and good oral hygiene practices.",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "IDF Diabetes Atlas 2023: Oral Health and Diabetes. WHO Guidelines on Diabetes, 2021: Oral Health.",
+      "source_location": "Section 16.2"
+    }
+  ],
+  "stateful_flagged": [],
+  "chunks_processed": 81,
+  "chunks_failed": [
+    "24-25",
+    "26-27",
+    "28-29",
+    "30-31",
+    "32-33",
+    "36-37",
+    "40-41",
+    "46-47",
+    "58-59",
+    "64-65",
+    "68-69",
+    "74-75",
+    "76-77",
+    "78-79",
+    "90-91",
+    "94-95",
+    "96-97",
+    "100-101",
+    "102-103",
+    "112-113",
+    "124-125",
+    "140-141",
+    "158-159",
+    "168-169",
+    "170-171",
+    "174-175",
+    "176-177",
+    "186-187",
+    "198-199",
+    "200-201"
+  ]
+}

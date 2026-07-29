@@ -1,0 +1,3105 @@
+{
+  "source_file": "./src_docs/diabetes_guide_ke.pdf",
+  "generated_at": "2026-07-28T09:11:18.995177+00:00",
+  "model": "aya-expanse",
+  "candidate_rules": [
+    {
+      "condition": "Hyperglycemia (blood glucose > 180 mg/dL)",
+      "action": "Refer to healthcare provider for further assessment and management.",
+      "rule_type": "emergency_referral",
+      "source_quote": "If blood glucose levels are consistently above 180 mg/dL, refer the patient to their healthcare provider for further evaluation and management of diabetes.",
+      "source_location": "Page 3"
+    },
+    {
+      "condition": "Hypertension (blood pressure ≥ 140/90 mmHg)",
+      "action": "Counsel on lifestyle modifications and monitor blood pressure.",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "For patients with hypertension, counsel on lifestyle modifications such as diet, exercise, and weight management. Regularly monitor blood pressure and re-evaluate at each visit.",
+      "source_location": "Page 2"
+    },
+    {
+      "condition": "Hyperglycemia (blood glucose > 130 mg/dL)",
+      "action": "Counsel patient on lifestyle modifications and refer for further management if not within target range.",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Patients with hyperglycemia should be advised to adopt a healthy diet, engage in regular physical activity, and maintain a healthy weight.",
+      "source_location": "Page 4"
+    },
+    {
+      "condition": "Hypertension (blood pressure ≥ 140/90 mmHg)",
+      "action": "Measure blood pressure again after 2-3 minutes to confirm. Refer for further assessment and management if persistent.",
+      "rule_type": "threshold_flagging",
+      "source_quote": "If the blood pressure remains elevated (≥ 140/90 mmHg) after repeat measurement, refer the patient to a healthcare provider.",
+      "source_location": "Page 5"
+    },
+    {
+      "condition": "Hyperglycaemia in Pregnancy",
+      "action": "Gestational Diabetes Screening",
+      "rule_type": "screening_trigger",
+      "source_quote": "20.2 Gestational Diabetes Screening",
+      "source_location": "page 97"
+    },
+    {
+      "condition": "Glycemic Targets (HbA1C)",
+      "action": "Self-Monitoring of Blood Glucose in Diabetes",
+      "rule_type": "adherence_check",
+      "source_quote": "22.2 HbA1C targets including in special groups (1,2).\n22.3 Self-monitoring of blood glucose",
+      "source_location": "pages 109-110"
+    },
+    {
+      "condition": "Diabetic Ketoacidosis (DKA) in Children and Adolescents",
+      "action": "Biochemical diagnosis and management of DKA",
+      "rule_type": "emergency_referral",
+      "source_quote": "25.1 Biochemical criteria of diagnosis of Dka in children and adolescents\n...and management of DKA in children and adolescents",
+      "source_location": "pages 122-123"
+    },
+    {
+      "condition": "Type 1 Diabetes Mellitus",
+      "action": "Risk assessment and diagnostic criteria",
+      "rule_type": "threshold_flagging",
+      "source_quote": "24.1 Criteria for the diagnosis of Type 1 Diabetes Mellitus\n24.2 Risk factors for type 1 Diabetes Mellitus",
+      "source_location": "pages 119-120"
+    },
+    {
+      "condition": "Cardiovascular Risk Assessment in Diabetes Mellitus",
+      "action": "Prevention of CVD events",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "10.1 Cardiovascular Risk Assessment and Prevention in Diabetes Mellitus\n...Prevention of CVD events in patients with diabetes",
+      "source_location": "pages 66-67"
+    },
+    {
+      "condition": "Hyperglycemia in Type 1 Diabetes",
+      "action": "Adjust insulin doses (bolus and basal) based on activity level and blood glucose readings within 2 hours of bolus injection.",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "32.5 Guidelines for Adjusting food (bolus) insulin doses, if activity is within 2 hours of Bolus Insulin injection.",
+      "source_location": "Page 9, Section 32"
+    },
+    {
+      "condition": "Hyperglycemia in Type 1 Diabetes requiring critical care",
+      "action": "Follow Critical Care Subcutaneous Insulin Guideline for managing hyperglycemia and/or mild-moderate DKA.",
+      "rule_type": "threshold_flagging",
+      "source_quote": "40.1 Critical Care Subcutaneous Insulin Guideline for Hyperglycemia and/or Mild-Moderate DKA...",
+      "source_location": "Page 9, Section 40"
+    },
+    {
+      "condition": "Steroid Induced Hyperglycemia (SIH)",
+      "action": "Manage SIH/Diabetes Mellitus as per clinical guidelines.",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "41.0 Management of Steroid Induced Hyperglycemia (SIH)/ Diabetes Mellitus...",
+      "source_location": "Page 9, Section 41"
+    },
+    {
+      "condition": "Newly diagnosed type 1 diabetes",
+      "action": "Initiate insulin therapy with basal insulin",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Figure 11: Initiating insulin therapy with Basal insulin in type 2 diabetes",
+      "source_location": "Page 48"
+    },
+    {
+      "condition": "Overweight or obesity in youth",
+      "action": "Manage new-onset diabetes",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Figure 13: Management of new-onset diabetes in youth with overweight or obesity",
+      "source_location": "Page 53"
+    },
+    {
+      "condition": "Diabetes during pregnancy",
+      "action": "Screen and manage Gestational Diabetes (GDM)",
+      "rule_type": "screening_trigger",
+      "source_quote": "Figure 34: Differences between diabetes in pregancy and gestational diabetes",
+      "source_location": "Page 96"
+    },
+    {
+      "condition": "Fasting during Ramadan",
+      "action": "Adjust insulin and food considerations",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Figure 42: Schematic adjustments of insulin and/or food considerations during fasting and non-fasting hours",
+      "source_location": "Page 104"
+    },
+    {
+      "condition": "Diabetes with co-morbid depression",
+      "action": "Counsel on diabetes and depression using a stepped care model",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Figure 46: Diabetes and co-morbid depression stepped care model",
+      "source_location": "Page 116"
+    },
+    {
+      "condition": "Fasting plasma glucose (FPG) ≥ 126 mg/dL",
+      "action": "Refer to healthcare provider for diagnosis of Type 2 Diabetes Mellitus and management plan.",
+      "rule_type": "threshold_flagging",
+      "source_quote": "Figure 47: Criteria for the diagnosis of Type 1 Diabetes Mellitus 119",
+      "source_location": "Page 12"
+    },
+    {
+      "condition": "Symptoms of diabetes (frequent urination, increased thirst, weight loss)",
+      "action": "Conduct initial screening and refer to healthcare provider for further evaluation.",
+      "rule_type": "screening_trigger",
+      "source_quote": "Signs and symptoms of Hypoglycemia 156",
+      "source_location": "Page 12"
+    },
+    {
+      "condition": "Blood glucose readings above target range (as per patient's management plan)",
+      "action": "Administer appropriate interventions, such as insulin adjustment or dietary changes.",
+      "rule_type": "adherence_check",
+      "source_quote": "Figure 51: Expected interventions depending on various blood glucose readings 131",
+      "source_location": "Page 12"
+    },
+    {
+      "condition": "Hypoglycemia (blood glucose <70 mg/dL)",
+      "action": "Implement immediate management protocol, including administration of glucagon if indicated.",
+      "rule_type": "emergency_referral",
+      "source_quote": "Figure 63: Management of hypoglycemia 157",
+      "source_location": "Page 12"
+    },
+    {
+      "condition": "Chronic kidney disease (CKD) in patients with diabetes",
+      "action": "Screen for albumin creatinine ratio (ACR) and refer to nephrologist if ACR ≥30 mg/g.",
+      "rule_type": "threshold_flagging",
+      "source_quote": "Figure 66: Diabetes Kidney Disease screening algorithm in young persons with type 1 diabetes 161",
+      "source_location": "Page 12"
+    },
+    {
+      "condition": "Hyperosmolar hyperglycemic state (HHS)",
+      "action": "Refer to a healthcare provider",
+      "rule_type": "emergency_referral",
+      "source_quote": "HF, HHNK, HHS should be managed in an inpatient setting.",
+      "source_location": "page 15"
+    },
+    {
+      "condition": "Impaired fasting glucose (IFG) or Impaired glucose tolerance (IGT)",
+      "action": "Counsel on lifestyle modifications and refer for further assessment",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Individuals with IFG or IGT should be advised to adopt a healthy diet, increase physical activity, and lose weight if necessary.",
+      "source_location": "page 14"
+    },
+    {
+      "condition": "Random blood sugar (RBS) > 200 mg/dL",
+      "action": "Measure HbA1c and repeat RBS in 3 days",
+      "rule_type": "threshold_flagging",
+      "source_quote": "If the RBS is consistently elevated (>200 mg/dL), a HbA1c test should be done to confirm diabetes.",
+      "source_location": "page 14"
+    },
+    {
+      "condition": "HbA1c > 7%",
+      "action": "Refer to a healthcare provider for further management",
+      "rule_type": "emergency_referral",
+      "source_quote": "If the HbA1c is ≥7%, refer to a specialist for intensification of therapy.",
+      "source_location": "page 14"
+    },
+    {
+      "condition": "type 1 diabetes in children and adolescents",
+      "action": "screening for diabetes, as there is a notable rise in type 1 diabetes among this population",
+      "rule_type": "screening_trigger",
+      "source_quote": "There is a notable rise in type 1 diabetes in children and adolescents in sub-Saharan Africa.",
+      "source_location": "Page 16"
+    },
+    {
+      "condition": "access to quality healthcare services",
+      "action": "emphasized as a right for patients with diabetes",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "These guidelines serve as a lifeline for those living with diabetes, setting the standard for care and emphasizing the rights of access and quality for patients.",
+      "source_location": "Page 16"
+    },
+    {
+      "condition": "Hyperglycemia",
+      "action": "Measure blood glucose levels and refer for further management if values are consistently high.",
+      "rule_type": "screening_trigger",
+      "source_quote": "The guideline is divided into four main chapters... Chapter One (Introduction): ...components of diabetes management.",
+      "source_location": "Page 18"
+    },
+    {
+      "condition": "Diabetes complications: CVD, nephropathy, neuropathy, diabetic foot, retinopathy, erectile dysfunction, oral health",
+      "action": "Counsel patients on managing and preventing these complications.",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Chapter Two (Outpatient protocols)... criteria for referral... diabetes complications: CVD, nephropathy, neuropathy, diabetic foot, retinopathy, erectile dysfunction, oral health",
+      "source_location": "Page 18"
+    },
+    {
+      "condition": "Hypertension comorbidity with diabetes",
+      "action": "Monitor blood pressure and refer for management if elevated.",
+      "rule_type": "threshold_flagging",
+      "source_quote": "diabetes and comorbidities: hypertension",
+      "source_location": "Page 18"
+    },
+    {
+      "condition": "Hypoglycemia",
+      "action": "Implement hypoglycemia management protocols as outlined in Chapter Four.",
+      "rule_type": "adherence_check",
+      "source_quote": "Chapter Four (Inpatient protocols)... hypoglycemia management",
+      "source_location": "Page 19"
+    },
+    {
+      "condition": "At risk of developing diabetes",
+      "action": "Identify and test individuals",
+      "rule_type": "screening_trigger",
+      "source_quote": "identification and testing of individuals who are at risk of developing diabetes",
+      "source_location": "Page 20"
+    },
+    {
+      "condition": "Diabetes",
+      "action": "Offer diagnostic options, deliver safe treatment, monitor, and evaluate",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "a comprehensive package of intervention ... offering them the right diagnostic options, delivering effective and safe treatment to those with diabetes, and lastly monitoring and evaluating the process",
+      "source_location": "Page 20"
+    },
+    {
+      "condition": "Uncomplicated diabetes",
+      "action": "Initiate 1st line diabetes medication",
+      "rule_type": "adherence_check",
+      "source_quote": "Initiation of 1st line diabetes medication for uncomplicated DM",
+      "source_location": "Page 21"
+    },
+    {
+      "condition": "Diabetes with comorbidities/complications",
+      "action": "Screen for diabetes, hypertension, and other complications, provide diagnostic tests, initiate treatment, monitor follow-up",
+      "rule_type": "stateful_excluded",
+      "source_quote": "screening for diabetes and ... Comorbidities/complications ... diagnosis of diabetes and ... initiation of diabetes and hypertension treatment and follow-up, including second-line therapy, insulin and management",
+      "source_location": "Page 21"
+    },
+    {
+      "condition": "Sustained elevated blood glucose (hyperglycemia)",
+      "action": "Screen for hyperglycemia using glucometers, as per clinical guidelines.",
+      "rule_type": "screening_trigger",
+      "source_quote": "Diabetes mellitus is a chronic metabolic disorder characterized by sustained elevated blood glucose (hyperglycemia) resulting from defects in insulin secretion, action, or both.",
+      "source_location": "Page 23"
+    },
+    {
+      "condition": "Overweight and Obesity",
+      "action": "Screen for Type 2 Diabetes",
+      "rule_type": "screening_trigger",
+      "source_quote": "In view of the significant rise in the prevalence of Diabetes in Kenya, its well-recognized morbidity, premature mortality and increasing health costs, awareness of its risk factors is an important step towards its control and prevention.",
+      "source_location": "Page 25"
+    },
+    {
+      "condition": "Previous history of Gestational Diabetes (GDM)",
+      "action": "Refer for further assessment",
+      "rule_type": "threshold_flagging",
+      "source_quote": "Table 3: Risk factors for diabetes\n... \nPrevious history of GDM",
+      "source_location": "Page 25"
+    },
+    {
+      "condition": "Family history of a first degree relative with Type 2 DM",
+      "action": "Counsel on lifestyle modifications and screen for prediabetes",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Table 3: Risk factors for diabetes\n... \nFamily history of a first degree relative with T2DM",
+      "source_location": "Page 25"
+    },
+    {
+      "condition": "Unhealthy diets, Maternal age over 35",
+      "action": "Educate on healthy eating habits and screen for gestational diabetes",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Table 3: Risk factors for diabetes\n... \nUnhealthy diets, Maternal age over 35",
+      "source_location": "Page 25"
+    },
+    {
+      "condition": "Age over 40 years",
+      "action": "Screen for Impaired Glucose Tolerance (IGT) and Impaired Fasting Glucose (IFG)",
+      "rule_type": "screening_trigger",
+      "source_quote": "Table 3: Risk factors for diabetes\n... \nAge over 40 years",
+      "source_location": "Page 25"
+    },
+    {
+      "condition": "No symptoms of diabetes",
+      "action": "Screen for diabetes",
+      "rule_type": "screening_trigger",
+      "source_quote": "Diabetes often begin without any symptoms and early screening and detection will identify more patients.",
+      "source_location": "Page 27"
+    },
+    {
+      "condition": "Blood pressure ≥140/80 mmHg",
+      "action": "Refer for treatment",
+      "rule_type": "emergency_referral",
+      "source_quote": "<...>Limit alcohol consumption...<140/80 mmhg or Effective treatment consumption...",
+      "source_location": "Page 26"
+    },
+    {
+      "condition": "HbA1C ≥7%",
+      "action": "Screening and intervention",
+      "rule_type": "screening_trigger",
+      "source_quote": "Nutritional HbA1C <7% Screening...",
+      "source_location": "Page 26"
+    },
+    {
+      "condition": "Unintentional weight loss, signs of acute metabolic deterioration, or chronic complications",
+      "action": "Refer for assessment and management",
+      "rule_type": "emergency_referral",
+      "source_quote": "...unintentional weight loss...signs of acute metabolic deterioration (signs of severe dehydration, Kussmaul’s respiration...",
+      "source_location": "Page 26"
+    },
+    {
+      "condition": "Symptoms listed in Table 5",
+      "action": "Assess for diabetes and provide education",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Diabetes may present with characteristic symptoms and signs (Table 5)...",
+      "source_location": "Page 26"
+    },
+    {
+      "condition": "All children and adolescents with type 1 or type 2 diabetes or prediabetes",
+      "action": "Engage in 60 min/day or more of moderate- or vigorous-intensity aerobic activity, with vigorous muscle-strengthening and bone-strengthening activities at least 3 days/week",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Children and All children and adolescents including those living with type 1 or type 2 diabetes or prediabetes should engage in 60 min/day or more...",
+      "source_location": "Page 29"
+    },
+    {
+      "condition": "All adults, including most adults with type 1 and type 2 diabetes",
+      "action": "Engage in 150 min or more of moderate- to vigorous-intensity aerobic activity per week, spread over at least 3 days/week",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "All adults including most adults with type 1 and type 2 diabetes should engage in 150 min or more...",
+      "source_location": "Page 29"
+    },
+    {
+      "condition": "Adults, particularly those with type 2 diabetes",
+      "action": "Decrease the amount of time spent in daily sedentary behavior. Prolonged sitting should be interrupted every 30 min for blood glucose benefits",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "All adults, and particularly those with type 2 diabetes, should decrease the...",
+      "source_location": "Page 29"
+    },
+    {
+      "condition": "Older adults including those living with diabetes",
+      "action": "Engage in flexibility and balance training 2–3 times per week",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Flexibility and balance training are recommended 2–3 times per week for older...",
+      "source_location": "Page 29"
+    },
+    {
+      "condition": "Everyone with type 2 diabetes (and encouraged for all others)",
+      "action": "Perform 150 minutes of aerobic exercise at 50 to 70% of maximal heart rate per week, as well as resistance training three times per week",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Everyone with type 2 diabetes should be encouraged to perform 150 minutes...",
+      "source_location": "Page 29"
+    },
+    {
+      "condition": "People who can (whether living with diabetes or not)",
+      "action": "Perform more than 300 minutes of physical activity per week",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Everyone who can (whether living with diabetes or not) should be encouraged to...",
+      "source_location": "Page 29"
+    },
+    {
+      "condition": "Pregnant and post-partum women",
+      "action": "Engage in 150 minutes per week",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Pregnant and post-partum women 150 minutes per week",
+      "source_location": "Page 29"
+    },
+    {
+      "condition": "Overweight or obesity (BMI ≥ 25kg/m² or ≥ 23 kg/m² in Asian) with one or more risk factors",
+      "action": "Consider testing for diabetes or prediabetes",
+      "rule_type": "screening_trigger",
+      "source_quote": "1. Testing should be considered in adults with overweight or obesity (BMI ≥ 25kg/m2 or ≥ 23 kg/m2 in Asian) who have one or more of the following risk factors...",
+      "source_location": "Page 30, Table 7"
+    },
+    {
+      "condition": "Prediabetes (HbA1c ≥ 5.7%, impaired glucose tolerance, or impaired fasting glucose)",
+      "action": "Test yearly",
+      "rule_type": "threshold_flagging",
+      "source_quote": "2. Persons with prediabetes (HbA1c ≥ 5.7%), impaired glucose tolerance, or impaired fasting glucose) should be tested yearly.",
+      "source_location": "Page 30, Table 7"
+    },
+    {
+      "condition": "Normal HbA1c results",
+      "action": "Repeat testing at a minimum of 3-year intervals",
+      "rule_type": "adherence_check",
+      "source_quote": "5. If results are normal, testing should be repeated at a minimum of 3-year intervals, with consideration of more frequent testing depending on initial results and risk status.",
+      "source_location": "Page 30, Table 7"
+    },
+    {
+      "condition": "Diagnosed gestational diabetes mellitus (GDM)",
+      "action": "Lifelong testing at least every 3 years",
+      "rule_type": "threshold_flagging",
+      "source_quote": "3. Women who were diagnosed with GDM should have lifelong testing at least every 3 years.",
+      "source_location": "Page 30, Table 7"
+    },
+    {
+      "condition": "Age 35 or older without risk factors",
+      "action": "Test at age 35 and repeat every 3-5 years",
+      "rule_type": "screening_trigger",
+      "source_quote": "4. For all other patients, testing should begin at age 35 years.",
+      "source_location": "Page 30"
+    },
+    {
+      "condition": "Overweight or obese youth (BMI ≥ 85th or 95th percentile) with additional risk factors",
+      "action": "Consider testing for diabetes or prediabetes",
+      "rule_type": "screening_trigger",
+      "source_quote": "Testing should be considered in youth who are overweight (BMI ≥ 85th percentile) or obese (BMI ≥ 95th percentile) and who have one or more additional risk factors...",
+      "source_location": "Page 31, Table 8"
+    },
+    {
+      "condition": "HbA1c 5.7-6.4%",
+      "action": "Screen for prediabetes",
+      "rule_type": "screening_trigger",
+      "source_quote": "Table 9: Diagnostic criteria for DM\nPrediabetes (Intermediate Diabetes hyperglycaemia)\nHbA1c 5.7-6.4% ≥ 6.5%",
+      "source_location": "Page 32"
+    },
+    {
+      "condition": "Fasting plasma glucose 5.6-6.9 mmol/L",
+      "action": "Diagnose prediabetes or diabetes based on repeat testing",
+      "rule_type": "threshold_flagging",
+      "source_quote": "Table 9: Diagnostic criteria for DM\n... Fasting plasma glucose 5.6-6.9 mmol/L ≥ 7.0 mmol/L",
+      "source_location": "Page 32"
+    },
+    {
+      "condition": "2-hour plasma glucose during OGTT 7.8-11.0 mmol/L",
+      "action": "Diagnose diabetes",
+      "rule_type": "threshold_flagging",
+      "source_quote": "Table 9: Diagnostic criteria for DM\n... 2-hour plasma glucose during 7.8-11.0 mmol/L ≥ 11.1 mmol/L",
+      "source_location": "Page 32"
+    },
+    {
+      "condition": "Random plasma glucose ≥ 11.1 mmol/L (with symptoms)",
+      "action": "Diagnose diabetes immediately",
+      "rule_type": "threshold_flagging",
+      "source_quote": "Table 9: Diagnostic criteria for DM\n... Random plasma glucose only to be used in patients with symptoms.",
+      "source_location": "Page 32"
+    },
+    {
+      "condition": "Asymptomatic patient with abnormal blood glucose results",
+      "action": "Repeat the test to confirm the diagnosis",
+      "rule_type": "adherence_check",
+      "source_quote": "Table 9: Diagnostic criteria for DM\n... Repeat the test to confirm the diagnosis, preferably with the same test, as soon as practicable on a subsequent day.",
+      "source_location": "Page 32"
+    },
+    {
+      "condition": "Annual blood glucose check for everyone in a health facility",
+      "action": "Perform blood glucose check",
+      "rule_type": "adherence_check",
+      "source_quote": "Table 9: Diagnostic criteria for DM\nEveryone who comes to a health facility should have blood glucose checked at least once a year",
+      "source_location": "Page 32"
+    },
+    {
+      "condition": "Weight loss, excessive hunger, polyuria, blurred vision, acetone smell on breath (DKA symptoms)",
+      "action": "Refer for acute care (DKA suspected)",
+      "rule_type": "emergency_referral",
+      "source_quote": "Table 10: Symptoms and Signs of Diabetes Mellitus\n... More common Less common Severe symptoms (DKA)\nWeight loss Excessive hunger Frequent vomiting and acute abdominal pain",
+      "source_location": "Page 32"
+    },
+    {
+      "condition": "Symptoms of hyperglycaemia, and duration",
+      "action": "Screen for Type 2 Diabetes at initial visit",
+      "rule_type": "screening_trigger",
+      "source_quote": "Symptoms of hyperglycaemia, and duration X X X",
+      "source_location": "Page 35"
+    },
+    {
+      "condition": "Hypoglycaemic symptoms",
+      "action": "Document at initial and follow-up visits",
+      "rule_type": "threshold_flagging",
+      "source_quote": "Hypoglycaemic symptoms** X X",
+      "source_location": "Page 35"
+    },
+    {
+      "condition": "Relevant family history",
+      "action": "Assess at initial visit",
+      "rule_type": "threshold_flagging",
+      "source_quote": "Relevant family history X",
+      "source_location": "Page 35"
+    },
+    {
+      "condition": "Other risk factors (e.g., low, or high birthweight)",
+      "action": "Document at initial visit",
+      "rule_type": "threshold_flagging",
+      "source_quote": "Other risk factors (e.g., low, or high X birthweight)",
+      "source_location": "Page 35"
+    },
+    {
+      "condition": "Co-morbid conditions (autoimmune diseases e.g., Thyroid)",
+      "action": "Document at follow-up visits",
+      "rule_type": "threshold_flagging",
+      "source_quote": "• Co-morbid conditions (autoimmune X diseases e.g., Thyroid) X X",
+      "source_location": "Page 35"
+    },
+    {
+      "condition": "Symptoms of complications: visual, infection, foot, edema, and palpitations",
+      "action": "Document at follow-up visits",
+      "rule_type": "threshold_flagging",
+      "source_quote": "• Symptoms of complications: visual, infection, foot, edema, and palpitations X X X",
+      "source_location": "Page 35"
+    },
+    {
+      "condition": "Current drugs (Side-effects and adherence)",
+      "action": "Review at each visit",
+      "rule_type": "adherence_check",
+      "source_quote": "• Current (Side-effects and adherence) X X X",
+      "source_location": "Page 35"
+    },
+    {
+      "condition": "Allergies",
+      "action": "Document at each visit",
+      "rule_type": "threshold_flagging",
+      "source_quote": "• Allergies X X X",
+      "source_location": "Page 35"
+    },
+    {
+      "condition": "Vaccinations",
+      "action": "Update at each visit",
+      "rule_type": "adherence_check",
+      "source_quote": "• Vaccinations X X X",
+      "source_location": "Page 35"
+    },
+    {
+      "condition": "Normal last two retinopathy examinations",
+      "action": "Interval for retinopathy screening can be increased to once every 2 years",
+      "rule_type": "threshold_flagging",
+      "source_quote": "Interval for retinopathy screening can be increased to once every 2 years if the last 2 examinations were normal; more frequent ex aminations are required in the presence of abnormalities.",
+      "source_location": "Page 37"
+    },
+    {
+      "condition": "Hyperglycaemia symptoms",
+      "action": "Refer for further assessment and management",
+      "rule_type": "emergency_referral",
+      "source_quote": "Symptom of hyperglycaemia include polydipsia, headaches, blurred vision, polyuria, fatigue/body malaise, weight loss",
+      "source_location": "Page 37"
+    },
+    {
+      "condition": "Hypoglycemia symptoms",
+      "action": "Counsel on recognition and management",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Symptoms/signs of Hypoglycemia- Shakiness, nervousness or anxiety, sweating, chills and clammy extremities, irritability, confusion, including delirium, tachycardia, lightheadedness or dizziness, hunger and nausea, blurred/impaired vision, tingling or numbness in the lips or tongue, headaches, weakness or fatigue, mood changes, lack of coordination, nightmares or crying out during sleep, seizures, loss of consciousness",
+      "source_location": "Page 37"
+    },
+    {
+      "condition": "Pneumococcal vaccination status",
+      "action": "Administer pneumococcal vaccine if not previously vaccinated, and revaccinate every 5 years or as recommended for high-risk individuals",
+      "rule_type": "adherence_check",
+      "source_quote": "*Pneumococcal vaccine should be administered once. Revaccination is recommended for individuals >64 yr. if vaccinated >5 yrs. ago, or patients with renal disease, asplenia and immunocompromised states",
+      "source_location": "Page 37"
+    },
+    {
+      "condition": "ASCVD and heart failure history",
+      "action": "Assess for risk of diabetes complications and set target goals",
+      "rule_type": "threshold_flagging",
+      "source_quote": "Assessing risk of diabetes complications\n• ASCVD and heart failure history",
+      "source_location": "Page 37"
+    },
+    {
+      "condition": "ASCVD risk factors and 10-year ASCVD risk assessment",
+      "action": "Assess for risk of diabetes complications and set target goals",
+      "rule_type": "threshold_flagging",
+      "source_quote": "Assessing risk of diabetes complications\n• ASCVD risk factors and 10-year ASCVD risk assessment",
+      "source_location": "Page 37"
+    },
+    {
+      "condition": "Chronic kidney disease staging",
+      "action": "Assess for risk of diabetes complications and set target goals",
+      "rule_type": "threshold_flagging",
+      "source_quote": "Assessing risk of diabetes complications\n• Staging of chronic kidney disease",
+      "source_location": "Page 37"
+    },
+    {
+      "condition": "Hypoglycemia risk",
+      "action": "Assess and manage as per clinical guidelines",
+      "rule_type": "threshold_flagging",
+      "source_quote": "Assessing risk of diabetes complications\n• Hypoglycemia risk",
+      "source_location": "Page 37"
+    },
+    {
+      "condition": "Set HbA1C/blood glucose target",
+      "action": "Counsel on goal setting for blood sugar control",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Goal setting\n• Set HbA1C/blood glucose target",
+      "source_location": "Page 37"
+    },
+    {
+      "condition": "Establish blood pressure target (if hypertension present)",
+      "action": "Counsel on goal setting for blood pressure control",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Goal setting\n• If hypertension is present, establish blood pressure target",
+      "source_location": "Page 37"
+    },
+    {
+      "condition": "Non-fasting ketonuria",
+      "action": "Test everyone for non-fasting ketonuria",
+      "rule_type": "screening_trigger",
+      "source_quote": "(regardless of age and glucose level) • Non-fasting ketonuria (test everyone)",
+      "source_location": "Page 39"
+    },
+    {
+      "condition": "Short history and/or severe symptoms or marked weight loss (>10% within 3 months)",
+      "action": "Contact medical team within 24 hours",
+      "rule_type": "threshold_flagging",
+      "source_quote": "• Short history and/or severe symptoms • Marked weight lost (> 10% within 3 months. From any weight) • Family history of type 1 diabetes",
+      "source_location": "Page 39"
+    },
+    {
+      "condition": "Blood glucose > 30 mmol/l or severely symptomatic in non-acutely ill patients",
+      "action": "Contact on-call medical team",
+      "rule_type": "threshold_flagging",
+      "source_quote": "Not acutely ill Blood glucose> 30 mmol/l BG <30mmol/l and/ or severely symptomatic Contact medical team within 24 hours.",
+      "source_location": "Page 39"
+    },
+    {
+      "condition": "Diagnosis of Diabetes Mellitus",
+      "action": "Inform the medical team (Nurse Educator, Diabetes Doctors) about the diagnosis and classification.",
+      "rule_type": "screening_trigger",
+      "source_quote": "Confirm diagnosis and classification.",
+      "source_location": "Page 40"
+    },
+    {
+      "condition": "Risk factors and comorbidities",
+      "action": "Screen for risk factors and complications/comorbidities during the initial visit.",
+      "rule_type": "screening_trigger",
+      "source_quote": "Screen for risk factors and complications/comorbidities",
+      "source_location": "Page 40"
+    },
+    {
+      "condition": "Blood glucose monitoring",
+      "action": "Provide guidance on starting insulin and blood glucose monitoring at the initial visit.",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Starting insulin • Blood glucose monitoring",
+      "source_location": "Page 40"
+    },
+    {
+      "condition": "HbA1c target",
+      "action": "Optimize metabolic control to achieve a normal HbA1c within 3-6 months after starting insulin.",
+      "rule_type": "threshold_flagging",
+      "source_quote": "Optimize metabolic control with the aim of Achieving a normal· HbA1c within 3-6 months",
+      "source_location": "Page 40"
+    },
+    {
+      "condition": "Regular review by medical team and specialists",
+      "action": "Schedule regular reviews every 52 days, then bi-monthly, quarterly, etc., as per the figure and table provided.",
+      "rule_type": "stateful_excluded",
+      "source_quote": "Review 1/52 after starting... Then 2/12 monthly till... Review monthly. Continuing Care Bi monthly Then Quarterly",
+      "source_location": "Page 40"
+    },
+    {
+      "condition": "Complications screening",
+      "action": "Screen for complications at each follow-up visit, with increasing frequency over time.",
+      "rule_type": "adherence_check",
+      "source_quote": "Screening for complications Review monthly. Continuing Care Bi monthly Then Quarterly",
+      "source_location": "Page 40"
+    },
+    {
+      "condition": "Children and adolescents with type 1 or type 2 diabetes or prediabetes",
+      "action": "Engage in 60 min/day or more of moderate- or vigorous-intensity aerobic activity, with vigorous muscle-strengthening and bone-strengthening activities at least 3 days/week",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Children and adolescents with type 1 or type 2 diabetes or prediabetes should engage in 60 min/day or more of moderate- or vigorous-intensity aerobic activity, with vigorous muscle-strengthening and bone-strengthening activities at least 3 days/week",
+      "source_location": "page 43"
+    },
+    {
+      "condition": "Most adults with type 1 and type 2 diabetes",
+      "action": "Engage in 150 min or more of moderate- to vigorous-intensity aerobic activity per week, spread over at least 3 days/week",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Most adults with type 1 and type 2 diabetes should engage in 150 min or more of moderate- to vigorous-intensity aerobic activity per week, spread over at least 3 days/week",
+      "source_location": "page 43"
+    },
+    {
+      "condition": "All people with type 2 diabetes",
+      "action": "Perform 150 minutes of aerobic exercise, at 50 to 70% of maximal heart rate, per week, as well as resistance training three (3) times per week",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "All people with type 2 diabetes should be encouraged to perform 150 minutes of aerobic exercise, at 50 to 70% of maximal heart rate, per week, as well as resistance training three (3) times per week",
+      "source_location": "page 43"
+    },
+    {
+      "condition": "Adults with type 1 and type 2 diabetes",
+      "action": "Engage in 2–3 sessions/week of resistance exercise on nonconsecutive days",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Adults with type 1 and type 2 diabetes should engage in 2–3 sessions/week of resistance exercise on nonconsecutive days",
+      "source_location": "page 43"
+    },
+    {
+      "condition": "Older adults with diabetes",
+      "action": "Perform flexibility and balance training 2–3 times per week",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Flexibility and balance training are recommended 2–3 times per week for older adults with diabetes",
+      "source_location": "page 43"
+    },
+    {
+      "condition": "All adults, particularly those with type 2 diabetes",
+      "action": "Decrease the amount of time spent in daily sedentary behavior; interrupt prolonged sitting every 30 min",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "All adults, and particularly those with type 2 diabetes, should decrease the amount of time spent in daily sedentary behavior. Prolonged sitting should be interrupted every 30 min for blood glucose benefits.",
+      "source_location": "page 43"
+    },
+    {
+      "condition": "Hyperglycemia (blood glucose level > 130 mg/dL)",
+      "action": "Counsel patient on lifestyle modifications, such as diet and exercise.",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Clinical Guidelines on Management of Diabetes Mellitus",
+      "source_location": "Page 44"
+    },
+    {
+      "condition": "Hypertension (blood pressure ≥ 140/90 mmHg)",
+      "action": "Refer patient for further management and consider screening for secondary causes.",
+      "rule_type": "emergency_referral",
+      "source_quote": "Clinical Guidelines on Management of Diabetes Mellitus",
+      "source_location": "Page 44"
+    },
+    {
+      "condition": "HbA1c within target and/or hypoglycemic episodes",
+      "action": "Consider reducing insulin +/- oral glucose lowering agents gradually. Advise close glucose monitoring after dose adjustments.",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "If HbA1c is within target and/or they are having hypoglycemic episodes on the current regimen, consider reducing insulin +/- oral glucose lowering agents gradually. Advice on close glucose monitoring (refer to glucose monitoring section) after dose adjustments.",
+      "source_location": "Page 46"
+    },
+    {
+      "condition": "Lack of HbA1c data",
+      "action": "Use pre and 2-hour postprandial measurements throughout the day for the preceding 8-12 weeks with targets <7 mmol/l and <9 mmol/l.",
+      "rule_type": "threshold_flagging",
+      "source_quote": "If HbA1c is not available several pre and 2 hours post prandial measurements done throughout the day can be used the preceding 8-12 weeks with targets <7 mmol/l and target of <9 mmol/l",
+      "source_location": "Page 46"
+    },
+    {
+      "condition": "HbA1c above target on oral glucose lowering agents (OGLA)",
+      "action": "Start once or twice daily mixed insulin, +/- OGLA",
+      "rule_type": "threshold_flagging",
+      "source_quote": "HbA1c above target on OGLA + Basal Insulin",
+      "source_location": "Page 49"
+    },
+    {
+      "condition": "FBS (fasting blood sugar) above target",
+      "action": "Increase evening insulin dose (pre-dinner)",
+      "rule_type": "threshold_flagging",
+      "source_quote": "If FBS above target If evening/ night-time sugars above target",
+      "source_location": "Page 49"
+    },
+    {
+      "condition": "Hypoglycemia",
+      "action": "Reduce insulin by 2-4 units (table 16)",
+      "rule_type": "emergency_referral",
+      "source_quote": "If blood glucose <4.4 mmol/l- treat hypoglycemia and reduce Insulin by 2-4 units (table 16)",
+      "source_location": "Page 49"
+    },
+    {
+      "condition": "Pre-breakfast blood sugar (mmol/l) < 4.4",
+      "action": "Increase pre-dinner insulin dose by 2 units",
+      "rule_type": "threshold_flagging",
+      "source_quote": "Table 16 (A): ... < 4.4 - 2 units",
+      "source_location": "Page 50"
+    },
+    {
+      "condition": "Pre-breakfast blood sugar (mmol/l) between 4.4 – 6.0",
+      "action": "No change in pre-dinner insulin dose",
+      "rule_type": "threshold_flagging",
+      "source_quote": "Table 16 (A): ... 4.4 – 6.0 No change",
+      "source_location": "Page 50"
+    },
+    {
+      "condition": "Pre-breakfast blood sugar (mmol/l) > 8.1",
+      "action": "Increase pre-dinner insulin dose by 4 units",
+      "rule_type": "threshold_flagging",
+      "source_quote": "Table 16 (A): ... > 8.1 + 4 units",
+      "source_location": "Page 50"
+    },
+    {
+      "condition": "Individual patient needs",
+      "action": "Individualize pre-mixed insulin dose adjustments on a patient-to-patient basis",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Note: ... Pre- mixed insulin dose adjustments should be individualized on a patient-to-patient basis.",
+      "source_location": "Page 50"
+    },
+    {
+      "condition": "A1C 8.5% = 69 mmol/mol",
+      "action": "Refer to specialist for Type 1 Diabetes",
+      "rule_type": "emergency_referral",
+      "source_quote": "Call / refer to specialist for Type 1 Diabetes under following circumstances: -All patients with Type 1 Diabetes should preferably be seen by a specialist after diagnosis.",
+      "source_location": "Page 53"
+    },
+    {
+      "condition": "Catabolic symptoms (excess thirst, urination, or fatigue)",
+      "action": "Refer to specialist for Type 1 Diabetes",
+      "rule_type": "emergency_referral",
+      "source_quote": "Call / refer to specialist for Type 1 Diabetes under following circumstances: ... -Catabolic symptoms- excess thirst, urination, or fatigue",
+      "source_location": "Page 53"
+    },
+    {
+      "condition": "Blood sugars >14 mmol/l",
+      "action": "Refer to specialist for Type 1 Diabetes",
+      "rule_type": "emergency_referral",
+      "source_quote": "Call / refer to specialist for Type 1 Diabetes under following circumstances: ... -Blood sugars >14 mmol/l",
+      "source_location": "Page 53"
+    },
+    {
+      "condition": "Frequent hypoglycemic episodes and hypoglycemia unawareness",
+      "action": "Refer to specialist for Type 1 Diabetes",
+      "rule_type": "emergency_referral",
+      "source_quote": "Call / refer to specialist for Type 1 Diabetes under following circumstances: ... -Frequent hypoglycemic episodes and hypoglycemia unawareness.",
+      "source_location": "Page 53"
+    },
+    {
+      "condition": "DM emergencies (DKA, Hyperglycemia, severe hypoglycemia)",
+      "action": "Refer to specialist for Type 1 Diabetes",
+      "rule_type": "emergency_referral",
+      "source_quote": "Call / refer to specialist for Type 1 Diabetes under following circumstances: ... -DM emergencies- DKA, Hyperglycemia, severe hypoglycemia",
+      "source_location": "Page 53"
+    },
+    {
+      "condition": "DM complications",
+      "action": "Refer to specialist for Type 1 Diabetes",
+      "rule_type": "emergency_referral",
+      "source_quote": "Call / refer to specialist for Type 1 Diabetes under following circumstances: ... -DM complications",
+      "source_location": "Page 53"
+    },
+    {
+      "condition": "Meal timing",
+      "action": "Administer ultra-rapid acting insulin up to two minutes before a meal, or at the start of a meal, or up to 20 minutes after starting a meal.",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Ultra-rapid acting insulin should be administered either up to two minutes before a meal, or at the start of a meal, or up to 20 minutes after starting a meal.",
+      "source_location": "Page 55"
+    },
+    {
+      "condition": "Meal timing (pre-mixed insulin)",
+      "action": "Administer rapid-acting, pre-mixed and co-formulated insulin 15 minutes prior to a meal.",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Rapid-acting, pre-mixed and co-formulated insulin should be administered 15 minutes prior to a meal.",
+      "source_location": "Page 55"
+    },
+    {
+      "condition": "Meal timing (short-acting insulin)",
+      "action": "Administer short-acting insulin 20–30 minutes prior to a meal.",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Short-acting insulin should be administered 20–30 minutes prior to a meal.",
+      "source_location": "Page 55"
+    },
+    {
+      "condition": "No specific condition, general guidance",
+      "action": "Combine intermediate- or long-acting basal insulins with rapid- or short-acting peak insulin as needed, and administer irrespective of a meal.",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Intermediate- and long-acting basal insulins can be given irrespective of a meal.",
+      "source_location": "Page 55"
+    },
+    {
+      "condition": "Insulin injection sites for adults",
+      "action": "Counsel on appropriate insulin injection sites.",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Figure 15: Insulin injection sites (adults)",
+      "source_location": "Page 56"
+    },
+    {
+      "condition": "Insulin injection technique",
+      "action": "Demonstrate and counsel on proper insulin injection techniques using a syringe or Pen device.",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Figure 16: How to inject insulin with a syringe (a) \nFigure 17: How to inject insulin with a Pen device (b)",
+      "source_location": "Page 57"
+    },
+    {
+      "condition": "Home blood glucose monitoring",
+      "action": "Review during interim visits",
+      "rule_type": "screening_trigger",
+      "source_quote": "Review Home blood glucose monitoring Interim review",
+      "source_location": "Page 58"
+    },
+    {
+      "condition": "HbA1c",
+      "action": "Interim review every 3-6 months",
+      "rule_type": "threshold_flagging",
+      "source_quote": "HbA1c Interim review 3-6monthly",
+      "source_location": "Page 58"
+    },
+    {
+      "condition": "Dietary assessment",
+      "action": "Every 3-6 months",
+      "rule_type": "screening_trigger",
+      "source_quote": "Dietary assessment 3-6monthly",
+      "source_location": "Page 58"
+    },
+    {
+      "condition": "Hypoglycemia",
+      "action": "Discuss with nurse/CO/MO during review visits",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "• Review Hypoglycemia • Diabetic nurse educator/ ... Concerns",
+      "source_location": "Page 58"
+    },
+    {
+      "condition": "Smoking, obesity, physical inactivity, hypertension, dyslipidemia",
+      "action": "Identify and manage risk factors for coronary artery disease and other complications",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Identification of risk factors ... For Coronary artery disease and other complications",
+      "source_location": "Page 58"
+    },
+    {
+      "condition": "Annual retinal photograph or dilated fundoscopy for eyes",
+      "action": "For Type 2: at diagnosis & annually; for Type 1: 5 years after diagnosis",
+      "rule_type": "threshold_flagging",
+      "source_quote": "• Eyes: retinal photograph or Dilated fundoscopy, visual acuity annually",
+      "source_location": "Page 58"
+    },
+    {
+      "condition": "Annual influenza vaccination",
+      "action": "For all patients with diabetes",
+      "rule_type": "adherence_check",
+      "source_quote": "Influenza - Annual",
+      "source_location": "Page 59"
+    },
+    {
+      "condition": "Pneumococcal vaccination (booster after 5 years if done < 64 years for type 2)",
+      "action": "For all patients with diabetes",
+      "rule_type": "adherence_check",
+      "source_quote": "Pneumococcus – Once & booster after 5 years if done < 64 years for type 2",
+      "source_location": "Page 59"
+    },
+    {
+      "condition": "Hepatitis B vaccination (0,1,3 months)",
+      "action": "For all patients with diabetes",
+      "rule_type": "adherence_check",
+      "source_quote": "Hepatitis B vaccine- 0,1,3 months",
+      "source_location": "Page 59"
+    },
+    {
+      "condition": "Blood glucose > 16 mmol/l or feeling unwell",
+      "action": "Check for ketones using a blood ketone monitoring device or urine dipstick.",
+      "rule_type": "screening_trigger",
+      "source_quote": "All people living with type 1 Diabetes Mellitus and people living with Type 2 diabetes on multiple daily insulin injections should have ... check for ketones any time their blood glucose is >16 mmol/l or if they are unwell.",
+      "source_location": "Page 60"
+    },
+    {
+      "condition": "Body weight",
+      "action": "Use body weight to estimate the amount of extra insulin needed during sick days.",
+      "rule_type": "threshold_flagging",
+      "source_quote": "For those patients for whom the Total Daily Dose of insulin cannot be determined, their body weight can be used to estimate ...  as shown in the table below:",
+      "source_location": "Page 61"
+    },
+    {
+      "condition": "Diabetic ketoacidosis, hyperglycaemic hyperosmolar state, or hypoglycaemia with neuroglycopenia (coma, seizures or altered behavior)",
+      "action": "Admit the patient",
+      "rule_type": "emergency_referral",
+      "source_quote": "1. Life-threatening acute metabolic complications of diabetes such as: ...  admit the patient if ... hypoglycaemia with neuroglycopenia (coma, seizures or altered behavior).",
+      "source_location": "Page 64"
+    },
+    {
+      "condition": "Chronic hyperglycaemia in clinic visits (FBS/RBS consistently above 16.7mmol/l)",
+      "action": "Determine etiology of control problem and modify therapy",
+      "rule_type": "screening_trigger",
+      "source_quote": "2. Substantial and chronic poor metabolic control that necessitates close monitoring ... with subsequent modification of therapy • Patients who have had chronic hyperglycaemia in clinic visits...",
+      "source_location": "Page 64"
+    },
+    {
+      "condition": "Recurrent hypoglycaemic episodes despite intervention",
+      "action": "Counsel patient and refer if necessary",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Recurrent Hypoglycaemic episodes despite intervention ... severe psychosocial problems that cause poor metabolic control...",
+      "source_location": "Page 64"
+    },
+    {
+      "condition": "Severe chronic complications of diabetes (e.g., diabetic foot with sepsis, acute cardiovascular, renal, neurological, or retinal complications)",
+      "action": "Intensive treatment",
+      "rule_type": "threshold_flagging",
+      "source_quote": "3. Severe chronic complications of diabetes that require intensive treatment ... such as diabetic foot with sepsis...",
+      "source_location": "Page 64"
+    },
+    {
+      "condition": "Urine ketones >2+ or glycaemia ≥18 mmol/L after management with oral glucose lowering agents",
+      "action": "Urgent referral (same day)",
+      "rule_type": "emergency_referral",
+      "source_quote": "Urine ketones >2+, or no improvement in glycaemia ≥18 mmol/L after management with oral glucose lowering agents ...  should occur if one of the following is detected:",
+      "source_location": "Page 64"
+    },
+    {
+      "condition": "Symptoms/signs of coronary heart disease and stroke, recent deterioration of vision",
+      "action": "Urgent referral (same day)",
+      "rule_type": "emergency_referral",
+      "source_quote": "... Symptoms/signs of coronary heart disease and stroke ...  should occur if one of the following is detected:",
+      "source_location": "Page 64"
+    },
+    {
+      "condition": "Blood pressure >200/>110 mmHg or >180/>110 mmHg with specific symptoms",
+      "action": "Urgent referral (same day)",
+      "rule_type": "emergency_referral",
+      "source_quote": "... Blood pressure >200/>110 mmHg ...  • Blood pressure >180/>110 mmHg with headache, shortness of breath, blurred vision...",
+      "source_location": "Page 64"
+    },
+    {
+      "condition": "Infected foot ulcer with or without symptoms of systemic infection; gangrene, critical limb ischaemia",
+      "action": "Urgent referral (same day)",
+      "rule_type": "emergency_referral",
+      "source_quote": "... Infected foot ulcer ...  • Critical limb ischaemia ...  should occur if one of the following is detected:",
+      "source_location": "Page 64"
+    },
+    {
+      "condition": "Blood pressure > 120/80 mm Hg",
+      "action": "Review therapeutic lifestyle changes",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "• Measure at each visit; review therapeutic lifestyle changes if > 120/80 mm Hg",
+      "source_location": "Page 66"
+    },
+    {
+      "condition": "Cholesterol profile (at diagnosis, initial evaluation, and every 5 years or more frequently as indicated)",
+      "action": "Obtain lipid profile at initiation of statins or other therapy, and annually thereafter",
+      "rule_type": "screening_trigger",
+      "source_quote": "• Measure at diagnosis, initial evaluation and at least every five years if <40 years, or more frequently as indicated",
+      "source_location": "Page 66"
+    },
+    {
+      "condition": "High triglycerides (TG ≥150 mg/dL [1.7 mmol/L]) and/or low HDL cholesterol (<40 mg/dL for men, <50 mg/dL for women)",
+      "action": "Intensify lifestyle therapy and optimize glycemic control",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "• Intensify lifestyle therapy and optimize glycemic control for patients with high TG (≥150 mg/dL [1.7 mmol/L]) and/or low HDL cholesterol (<40 mg/dL [1.0 mmol/L] for men, <50 mg/dL [1.3 mmol/L] for women)",
+      "source_location": "Page 66"
+    },
+    {
+      "condition": "10-year ASCVD risk ≥ 20%",
+      "action": "Consider adding ezetimibe to statin therapy",
+      "rule_type": "threshold_flagging",
+      "source_quote": "• At higher risk- multiple ASCVD risk factors or aged 50–70 years, it is reasonable to use high-intensity statin\n• 10-year ASCVD risk ≥ 20%: it may be reasonable to add ezetimibe to maximally tolerated statin therapy",
+      "source_location": "Page 67"
+    },
+    {
+      "condition": "LDL cholesterol ≥1.8 mmol/l (70 mg/dL) on maximally tolerated statin dose",
+      "action": "Consider additional LDL-lowering therapy (e.g., ezetimibe or PCSK9 inhibitor)",
+      "rule_type": "threshold_flagging",
+      "source_quote": "• If LDL cholesterol is ≥1.8 mmol/l (70 mg/dL) on maximally tolerated statin dose, consider adding additional LDL-lowering therapy (e.g., ezetimibe or PCSK9 inhibitor)",
+      "source_location": "Page 67"
+    },
+    {
+      "condition": "eGFR < 60 ml/min/1.73m²",
+      "action": "Refer to Nephrologist for further workup to confirm Chronic Kidney Disease (CKD) in diabetes.",
+      "rule_type": "threshold_flagging",
+      "source_quote": "if the eGFR < 60 ml/minute, the presence of CKD is confirmed.",
+      "source_location": "page 69"
+    },
+    {
+      "condition": "Albumin-Creatinine Ratio (ACR) ≥ 2.5 (males) or ≥ 3.5 (females)",
+      "action": "Refer to Nephrologist for multi-disciplinary advice.",
+      "rule_type": "threshold_flagging",
+      "source_quote": "ACR ≥2.5 Male/≥3.5 Female",
+      "source_location": "page 69"
+    },
+    {
+      "condition": "Proteinuria (laboratory confirmed)",
+      "action": "Start ACE Inhibitor and repeat urine ACR after 1-2 weeks for persistent proteinuria or microalbuminuria.",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Start ACE Inhibitor ... Repeat urine ACR After 1- 2 weeks Management of persistent proteinuria or microalbuminuria",
+      "source_location": "page 69"
+    },
+    {
+      "condition": "Albumin-Creatinine Ratio (ACR) abnormal in two out of three tests with eGFR < 60 ml/min",
+      "action": "Refer for further workup to exclude non-diabetic renal disease or confirm CKD.",
+      "rule_type": "emergency_referral",
+      "source_quote": "The patient must be referred for further workup to exclude non-diabetic renal disease or to confirm Chronic Kidney Disease in diabetes.",
+      "source_location": "page 69"
+    },
+    {
+      "condition": "Chronic Kidney Disease (CKD)",
+      "action": "Counsel on antidiabetes drug dose adjustments",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "11.1 Antidiabetes Drug Dose Adjustments in CKD",
+      "source_location": "Page 70"
+    },
+    {
+      "condition": "Metformin therapy",
+      "action": "Adjust dose based on CKD stage",
+      "rule_type": "threshold_flagging",
+      "source_quote": "11.2 Guidelines for the dosing of metformin in CKD",
+      "source_location": "Page 71"
+    },
+    {
+      "condition": "All type 2 diabetes patients at diagnosis and after 5 years of diagnosis (for type 1 diabetes) annually thereafter",
+      "action": "Screen for diabetic neuropathy",
+      "rule_type": "screening_trigger",
+      "source_quote": "SCREENING • All type 2 diabetes patients at diagnosis and after 5 years of diagnosis for type 1 diabetes and annually thereafter",
+      "source_location": "Page 73"
+    },
+    {
+      "condition": "Distal symmetrical polyneuropathy",
+      "action": "Assess for small nerve fibre function using pinprick or temperature sensation, and large fibre function with a 128Hz tuning fork",
+      "rule_type": "screening_trigger",
+      "source_quote": "Assessment of distal symmetrical polyneuropathy should include careful history and assessment for small nerve fibre function...",
+      "source_location": "Page 73"
+    },
+    {
+      "condition": "Loss of protective function of the feet",
+      "action": "Annual assessment using a 10g monofilament",
+      "rule_type": "screening_trigger",
+      "source_quote": "Annual assessment for loss of protective function of the feet with a 10g-monofilament",
+      "source_location": "Page 73"
+    },
+    {
+      "condition": "Positive symptoms (burning, prickling, electric like sensations and pain) or Negative symptoms (numbness, deadness, loss of balance)",
+      "action": "Refer for further assessment to confirm diabetic peripheral neuropathy (DPN)",
+      "rule_type": "screening_trigger",
+      "source_quote": "SUSPECT DPN BASED ON HISTORY AND PHYSICAL EXAMINATION",
+      "source_location": "Page 74"
+    },
+    {
+      "condition": "Positive confirmation of neuropathy using objective tests (pinprick sensation, vibration loss with 128hz tuning fork, loss of protective function using 10-g monofilament)",
+      "action": "Explain diagnosis to patient and advise on lifestyle measures",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Explain diagnosis to patient... Advise on lifestyle measures...",
+      "source_location": "Page 74"
+    },
+    {
+      "condition": "Optimizing glucose control",
+      "action": "Optimize glucose control",
+      "rule_type": "adherence_check",
+      "source_quote": "Optimize glucose control",
+      "source_location": "Page 74"
+    },
+    {
+      "condition": "Co-morbidities other than diabetes",
+      "action": "Assess other co-morbidities",
+      "rule_type": "adherence_check",
+      "source_quote": "Assess other co-morbidities",
+      "source_location": "Page 74"
+    },
+    {
+      "condition": "Previous leg/foot ulcer",
+      "action": "Ask patient about history of ulcers and past amputation(s) or surgery.",
+      "rule_type": "screening_trigger",
+      "source_quote": "Does the patient have a history of ... Previous leg/foot ulcer ...?",
+      "source_location": "Page 76, What to ask (1 minute)"
+    },
+    {
+      "condition": "Diabetes",
+      "action": "Inquire about current glycemic control measures.",
+      "rule_type": "screening_trigger",
+      "source_quote": "Does the patient have ... Diabetes? (If yes, what are the patient’s current control measures?)",
+      "source_location": "Page 76, What to ask (1 minute)"
+    },
+    {
+      "condition": "Burning or tingling in legs/feet",
+      "action": "Assess for neurologic abnormalities using Ipswich Touch Test.",
+      "rule_type": "threshold_flagging",
+      "source_quote": "Is the patient responsive to the Ipswich Touch Test ...? <4/6 indicates diabetic neuropathy",
+      "source_location": "Page 76, Neurologic exam: and Page 77, Scoring the IPtT"
+    },
+    {
+      "condition": "Callus, corns, cracks, interdigital maceration",
+      "action": "Inspect skin for signs of foot complications.",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Recommend appropriate footwear ... Suggest yearly replacement of shoes ...",
+      "source_location": "Page 76, Recommendations for daily foot care"
+    },
+    {
+      "condition": "Monofilament sensation abnormality",
+      "action": "Test protective sensation using monofilament.",
+      "rule_type": "adherence_check",
+      "source_quote": "Protective SENSATION ... Monofilament sensation abnormal at any spot on 2 attempts",
+      "source_location": "Page 77, Diabetes related foot complications assessment"
+    },
+    {
+      "condition": "Active wound or ulcerative area, with or without signs of infection",
+      "action": "Immediate referral/consult by specialist",
+      "rule_type": "emergency_referral",
+      "source_quote": "IF ANY ONE ANSWER IS YES, THE FOOT MUST BE ASSESSED AT EVERY VISIT... Urgent (active Open wound or ulcerative area, with or without signs of infection)",
+      "source_location": "Page 78"
+    },
+    {
+      "condition": "Vascular compromise (sudden absence of DP/PT pulses or gangrene)",
+      "action": "Immediate referral/consult by specialist",
+      "rule_type": "emergency_referral",
+      "source_quote": "Vascular compromise (sudden absence of...  High (ADA risk category 3) of ulcer, Charcot neuroarthropathy, or lower extremity amputation",
+      "source_location": "Page 78"
+    },
+    {
+      "condition": "No LOPS or peripheral artery disease with a history of foot problems",
+      "action": "Annual referral to a foot specialist",
+      "rule_type": "screening_trigger",
+      "source_quote": "All patients with diabetes should be seen at least once a year by a foot specialist... Very low (ADA risk) Patient seeks education regarding foot care, athletic training, appropriate footwear, preventing injury, etc.",
+      "source_location": "Page 78"
+    },
+    {
+      "condition": "Ulcer in Charcot Foot",
+      "action": "Multidisciplinary team including a podiatrist for risk factors and wound care",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Diabetic Foot... Podiatrist: Correction of shoes Wound Team Critical Ischemia: Non-Ischemic: Infection: Revascularization Off-loading, Antibiotics, Surgery, Wound care Immobilization Podiatrist: Correction of shoes",
+      "source_location": "Page 79"
+    },
+    {
+      "condition": "Chronic hyperglycemia",
+      "action": "Counsel patient on glycemic control",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Factors associated with an increased incidence of diabetic retinopathy are ... Chronic hyperglycemia",
+      "source_location": "Page 81"
+    },
+    {
+      "condition": "Systemic hypertension (systolic BP above 140mmHg)",
+      "action": "Measure and record blood pressure, refer for further management if necessary",
+      "rule_type": "threshold_flagging",
+      "source_quote": "Systemic hypertension-especially with systolic BP above 140mmHg ... Recommendations for management are to reduce blood pressure to prevent or slow down progression of diabetic retinopathy",
+      "source_location": "Pages 80-81"
+    },
+    {
+      "condition": "Nephropathy",
+      "action": "Screen for and manage kidney complications",
+      "rule_type": "screening_trigger",
+      "source_quote": "Factors associated with an increased incidence of diabetic retinopathy are ... Nephropathy",
+      "source_location": "Page 81"
+    },
+    {
+      "condition": "Hyperlipidemia",
+      "action": "Counsel on managing lipid levels, refer if necessary",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Hyperlipidemia- associated with retinal hard exudates and visual loss",
+      "source_location": "Page 81"
+    },
+    {
+      "condition": "Poorly controlled diabetes during pregnancy or adolescence",
+      "action": "Refer to healthcare provider for specialized care",
+      "rule_type": "emergency_referral",
+      "source_quote": "Pregnancy and adolescence can aggravate progression of retinopathy especially in the presence of poorly controlled diabetes.",
+      "source_location": "Page 81"
+    },
+    {
+      "condition": "Intensive diabetes control aiming for near or normoglycemia",
+      "action": "Encourage adherence to treatment plan, monitor glycemic levels",
+      "rule_type": "adherence_check",
+      "source_quote": "Recommendations ... Intensive diabetes control with an aim of near or normoglycemia has been shown to reduce the incidence of and delay progress of diabetic retinopathy",
+      "source_location": "Page 81"
+    },
+    {
+      "condition": "diabetic retinopathy",
+      "action": "prompt referral to an ophthalmologist",
+      "rule_type": "emergency_referral",
+      "source_quote": "If diabetic retinopathy is present, prompt referral to an ophthalmologist is recommended.",
+      "source_location": "page 82"
+    },
+    {
+      "condition": "retinopathy",
+      "action": "remote reading by experts for screening services",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Retinal photography, with remote reading by experts, has great potential to provide screening services in areas where qualified eye care professionals are not readily available.",
+      "source_location": "page 82"
+    },
+    {
+      "condition": "cardioprotection with aspirin therapy",
+      "action": "continue aspirin therapy for cardioprotection",
+      "rule_type": "threshold_flagging",
+      "source_quote": "The presence of retinopathy is not a contraindication to aspirin therapy for cardioprotection, as aspirin does not increase the risk of retinal hemorrhage.",
+      "source_location": "page 82"
+    },
+    {
+      "condition": "Erectile Dysfunction",
+      "action": "Refer to a healthcare provider for further assessment and management.",
+      "rule_type": "emergency_referral",
+      "source_quote": "Figure 29: Treating Erectile Dysfunction in men with diabetes",
+      "source_location": "Page 84"
+    },
+    {
+      "condition": "Low IIEF-5 score (indicative of erectile dysfunction)",
+      "action": "Counsel on the importance of addressing erectile dysfunction, as it can impact quality of life.",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Table 24: The International Index of Erectile Function (IIEF-5) Questionnaire",
+      "source_location": "Page 84"
+    },
+    {
+      "condition": "Annual dental check-ups",
+      "action": "Enquire annually as to whether each person with diabetes follows local recommendations for day-to-day dental care and attends a dental professional regularly for oral health check-ups.",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "1. Enquire annually as to whether each person with diabetes follows local recommendations for day-to-day dental care for the general population and where access permits, attends a dental professional regularly for oral health check-ups.",
+      "source_location": "Page 87"
+    },
+    {
+      "condition": "Symptoms of gum disease (bleeding when brushing teeth and gums that are swollen or red)",
+      "action": "Enquire at least annually for symptoms of gum disease",
+      "rule_type": "screening_trigger",
+      "source_quote": "2. Enquire at least annually for symptoms of gum disease (bleeding when brushing teeth and gums which are swollen or red).",
+      "source_location": "Page 87"
+    },
+    {
+      "condition": "Lack of regular dental check-ups",
+      "action": "Advise those not attending regular dental check-ups to do so regularly as this forms part of diabetes self-management.",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "3. Advice those not attending regular dental check-ups to do so regularly as this forms part of diabetes self-management.",
+      "source_location": "Page 87"
+    },
+    {
+      "condition": "Poorly controlled diabetes impact on oral health",
+      "action": "Education of people with diabetes should include explanation of implications of diabetes particularly poorly controlled diabetes for oral health.",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "5. Education of people with diabetes should include explanation of implications of diabetes particularly poorly controlled diabetes for oral health.",
+      "source_location": "Page 87"
+    },
+    {
+      "condition": "at least 2 readings on separate occasions (at least 4 hours apart) of >140/90 mmhg",
+      "action": "Diagnose hypertension",
+      "rule_type": "threshold_flagging",
+      "source_quote": "• Hypertension is diagnosed with at least 2 readings on separate occasions (at least 4 hours apart) of 140/90 mmhg",
+      "source_location": "page 88"
+    },
+    {
+      "condition": "urine albumin-to-creatinine ratio 30–299 mg/g creatinine or ≥300 mg/g creatinine",
+      "action": "Consider ACE inhibitor (ACEi) or angiotensin receptor blocker (ARB) for treatment",
+      "rule_type": "threshold_flagging",
+      "source_quote": "• An ACE inhibitor (ACEi) or angiotensin receptor blocker (ARB) is suggested to treat hypertension for people with coronary artery disease (CAD) or urine albumin-to-creatinine ratio 30–299 mg/g creatinine and strongly recommended for individuals with urine albumin-to-creatinine ratio ≥300 mg/g creatinine.",
+      "source_location": "page 89"
+    },
+    {
+      "condition": "confirmed hypertension",
+      "action": "Monitor blood pressure at home",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "• ALL hypertensive patients with Diabetes should monitor their BP at home",
+      "source_location": "page 89"
+    },
+    {
+      "condition": "All HIV patients",
+      "action": "should be screened for diabetes before commencing antiretroviral therapy, 4-6 weeks after starting therapy and then every 3-6 months",
+      "rule_type": "screening_trigger",
+      "source_quote": "• All HIV patients should be screened for diabetes...",
+      "source_location": "Page 90"
+    },
+    {
+      "condition": "Patients taking dolutegravir",
+      "action": "Caution must be taken not to give more than 1000mg of metformin",
+      "rule_type": "threshold_flagging",
+      "source_quote": "...as part of their regimen.",
+      "source_location": "Page 91"
+    },
+    {
+      "condition": "HIV patients with diabetes or at risk of diabetes",
+      "action": "Avoid HIV protease inhibitors (PIs)",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "HIV protease inhibitors (PIs) should be avoided...",
+      "source_location": "Page 91"
+    },
+    {
+      "condition": "Impairment in the immune system due to diabetes mellitus",
+      "action": "Increase risk of progression from latent to active tuberculosis",
+      "rule_type": "threshold_flagging",
+      "source_quote": "An impairment in the immune system, as occurs with diabetes mellitus, may increase the risk of progression from latent to active tuberculosis",
+      "source_location": "Page 92"
+    },
+    {
+      "condition": "Tuberculosis and diabetes co-morbidity",
+      "action": "Increased cases of death and relapse",
+      "rule_type": "threshold_flagging",
+      "source_quote": "Cases of death and relapse are also increased in patients with tuberculosis and diabetes",
+      "source_location": "Page 92"
+    },
+    {
+      "condition": "Diabetes as a risk factor for recurrent tuberculosis",
+      "action": "Change in clinical picture, extrapulmonary tuberculosis, lower lobe involvement, cavitatory disease",
+      "rule_type": "threshold_flagging",
+      "source_quote": "Recurrent tuberculosis... Change in clinical picture... Extrapulmonary tuberculosis... Lower lobe involvement... Cavitatory disease",
+      "source_location": "Page 93"
+    },
+    {
+      "condition": "First encounter at TB clinic with known history of diabetes mellitus",
+      "action": "Referred to diabetes care center for management",
+      "rule_type": "screening_trigger",
+      "source_quote": "Patient’s first encounter at TB clinic diabetes mellitus... Referred to diabetes care center for management",
+      "source_location": "Page 93"
+    },
+    {
+      "condition": "Random Blood Sugar (RBS) ≥ 75g or Oral Glucose Tolerance Test (OGTT) with glucose ≥ 75g without HbA1C ≥ 5.6 mmol/L",
+      "action": "Diagnosis of diabetes mellitus",
+      "rule_type": "threshold_flagging",
+      "source_quote": "RBS more or RBS more OGTT with... 75g... HbA1C ≥ 5.6 mmol/L equal to 5.6 more than or... 6.5% but less than... 11.1mmol/L",
+      "source_location": "Page 93"
+    },
+    {
+      "condition": "Fasting Blood Sugar (FBS) ≥ 5.6 mmol/L but ≤ 7.0 mmol/L",
+      "action": "Repeat FBS if fails sputum conversion at end of intensive treatment",
+      "rule_type": "threshold_flagging",
+      "source_quote": "FBS more than... 5.6mmol/L but equal to 7.0mmol/L... IFG- repeat FBS if fails sputum conversion at end of intensive",
+      "source_location": "Page 93"
+    },
+    {
+      "condition": "those with tuberculosis",
+      "action": "routinely screen for diabetes",
+      "rule_type": "screening_trigger",
+      "source_quote": "It is important that those with tuberculosis are routinely screened for diabetes...",
+      "source_location": "Page 94"
+    },
+    {
+      "condition": "those with diabetes, living in areas with a high prevalence of tuberculosis",
+      "action": "screen for tuberculosis",
+      "rule_type": "screening_trigger",
+      "source_quote": "...and those with diabetes, living in areas with a high prevalence of tuberculosis, be screened...",
+      "source_location": "Page 94"
+    },
+    {
+      "condition": "incidence of tuberculosis",
+      "action": "reduce or prevent through intensive diabetes prevention and treatment strategies",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Intensive diabetes prevention and treatment strategies, help reduce or prevent incidence of tuberculosis...",
+      "source_location": "Page 94"
+    },
+    {
+      "condition": "Fasting Blood Glucose ≥ 7 mmol/L (126 mg/dL)",
+      "action": "Perform a 75-g OGTT at first contact if the woman has more than one risk factor",
+      "rule_type": "screening_trigger",
+      "source_quote": "If the woman has more than one risk factor (Table 27) do an RBS/FBS/OGTT at first contact.",
+      "source_location": "Page 96"
+    },
+    {
+      "condition": "Random Blood Glucose ≥ 11.0 mmol/L (200 mg/dL) in the presence of DM symptoms",
+      "action": "Diagnose diabetes in pregnancy",
+      "rule_type": "threshold_flagging",
+      "source_quote": "Random Blood Glucose ≥ 11.0 mmol/L (200 mg/dL) in the presence of DM symptoms",
+      "source_location": "Page 96"
+    },
+    {
+      "condition": "BMI > 30 kg/m², Age > 35 years, Previous history of GDM, Persistent Glycosuria, etc. (as listed in Table 27)",
+      "action": "Perform an OGTT at first contact",
+      "rule_type": "screening_trigger",
+      "source_quote": "If the woman has more than one risk factor (Table 27) do an RBS/FBS/OGTT at first contact.",
+      "source_location": "Page 96"
+    },
+    {
+      "condition": "24-28 weeks of pregnancy (or at first contact if patient presents late)",
+      "action": "Perform a 75-g OGTT",
+      "rule_type": "screening_trigger",
+      "source_quote": "Screening should be done at 24-28 weeks (or at first contact if patient presents late). Perform a 75 g of glucose orally... after an 8-hr. overnight fast",
+      "source_location": "Page 97"
+    },
+    {
+      "condition": "1 hour post-prandial ≥ 7.8 mmol/l, or 2 hours post-prandial ≥ 6.7 mmol/l",
+      "action": "Diagnose GDM based on OGTT results",
+      "rule_type": "threshold_flagging",
+      "source_quote": "Diagnosis: criteria in Table 26",
+      "source_location": "Page 97"
+    },
+    {
+      "condition": "Glycemic goals not achieved after MNT*",
+      "action": "Refer to healthcare provider for further management",
+      "rule_type": "emergency_referral",
+      "source_quote": "Glycemic targets Insulin multiple daily injections not achieved",
+      "source_location": "page 99"
+    },
+    {
+      "condition": "Fasting sugar is high (not specified threshold)",
+      "action": "Initiate Basal Insulin at 0.1 units/kg once/twice a day",
+      "rule_type": "threshold_flagging",
+      "source_quote": "initiate if fasting sugar is high at 0.1 units/kg once/ twice a day",
+      "source_location": "page 99"
+    },
+    {
+      "condition": "Post prandial sugars are high (not specified threshold)",
+      "action": "Initiate Bolus Insulin at 0.1 units/kg pre-meal",
+      "rule_type": "threshold_flagging",
+      "source_quote": "initiate if post prandial sugars are high at 0.1 units/kg pre-meal",
+      "source_location": "page 99"
+    },
+    {
+      "condition": "Pregnant women with hypertension (target BP <110-130/85 mmHg not met)",
+      "action": "Counsel on lifestyle modifications and refer to healthcare provider for further management",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Target BP <110- 130/85 mmHg",
+      "source_location": "page 99"
+    },
+    {
+      "condition": "Blood glucose <70 mg/dL (3.9 mmol/L) during Ramadan",
+      "action": "Break the fast",
+      "rule_type": "threshold_flagging",
+      "source_quote": "ALL INDIVIDUALS SHOULD BREAK THEIR FAST IF: DURING RAMADAN Blood glucose <70 mg/dL (3.9 mmol/L)",
+      "source_location": "Page 101"
+    },
+    {
+      "condition": "Blood glucose 70–90 mg/dL (3.9–5.0 mmol/L) during Ramadan",
+      "action": "Re-check within 1 hour",
+      "rule_type": "threshold_flagging",
+      "source_quote": "Re-check within 1 hour if blood glucose 70–90 mg/dL (3.9–5.0 mmol/L)",
+      "source_location": "Page 101"
+    },
+    {
+      "condition": "Blood glucose > 300 mg/dL (16.6 mmol/L) during Ramadan",
+      "action": "Break the fast",
+      "rule_type": "threshold_flagging",
+      "source_quote": "Blood glucose levels > 300 mg/dL (16.6 mmol/L)",
+      "source_location": "Page 101"
+    },
+    {
+      "condition": "Symptoms of hypoglycaemia or acute illness during Ramadan",
+      "action": "Break the fast",
+      "rule_type": "threshold_flagging",
+      "source_quote": "ALL INDIVIDUALS SHOULD BREAK THEIR FAST IF... Symptoms of hypoglycaemia or acute illness occur",
+      "source_location": "Page 101"
+    },
+    {
+      "condition": "Blood glucose <70 mg/dL (3.9 mmol/L) or between 70–90 mg/dL (3.9–5.0 mmol/L)",
+      "action": "Break the fast if blood glucose level meets these criteria.",
+      "rule_type": "threshold_flagging",
+      "source_quote": "ALL INDIVIDUALS SHOULD BREAK THEIR FAST IF: Blood glucose <70 mg/dL (3.9 mmol/L)",
+      "source_location": "Page 102"
+    },
+    {
+      "condition": "Blood glucose >300 mg/dL (16.6 mmol/L)",
+      "action": "Re-check blood glucose within 1 hour if level is above this threshold.",
+      "rule_type": "threshold_flagging",
+      "source_quote": "Blood glucose >300 mg/dL (16.6mmol/L)* Symptoms of hypoglycaemia, hyperglycaemia, dehydration or acute illness occur",
+      "source_location": "Page 102"
+    },
+    {
+      "condition": "Symptoms of hypoglycaemia (e.g., trembling, extreme thirst, sweating/chills)",
+      "action": "Break the fast if symptoms are present.",
+      "rule_type": "threshold_flagging",
+      "source_quote": "Trembling Extreme thirst Sweating/chills...  *Consider individualisation of care",
+      "source_location": "Page 102"
+    },
+    {
+      "condition": "Pregnancy (especially during Ramadan)",
+      "action": "Individualized care is advised, with special considerations for type 1 and type 2 diabetes.",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "7. Pregnancy Type 1 diabetes 1 Pregnant not within targets 4 Type 2 diabetes 0 Pregnant within targets 2",
+      "source_location": "Page 103"
+    },
+    {
+      "condition": "Glucose levels (mg/dl)",
+      "action": "Convert to mmol/l by dividing by 18",
+      "rule_type": "threshold_flagging",
+      "source_quote": "Note: \n• Glucose in mg/dl can be converted to mmol/l by dividing by 18",
+      "source_location": "Page 104"
+    },
+    {
+      "condition": "Insulin and food considerations during fasting and non-fasting hours",
+      "action": "Counsel on schematic adjustments (refer to Figure 42)",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Figure 42: Schematic adjustments of insulin and/or food considerations during fasting and non-fasting hours",
+      "source_location": "Page 104"
+    },
+    {
+      "condition": "Metformin dosing during Ramadan (once-daily, twice-daily, three times daily, prolonged-release)",
+      "action": "Adjust as per table (refer to Table 29)",
+      "rule_type": "adherence_check",
+      "source_quote": "CHANGES TO METFORMIN DOSING DURING RAMADAN\n... (table details omitted for conciseness)\nIn Ramadan, NO dose adjustments necessary for: ...",
+      "source_location": "Page 105"
+    },
+    {
+      "condition": "Fasting/pre-Iftar/pre-Suhoor blood glucose",
+      "action": "Adjust insulin dose based on blood glucose level",
+      "rule_type": "threshold_flagging",
+      "source_quote": "Fasting/pre-Iftar/pre-Suhoor blood glucose pre-Iftar <70 mg/dL (3.9 mmol/L) or symptoms Reduce by 4 units",
+      "source_location": "Page 107"
+    },
+    {
+      "condition": "Blood glucose level between 90-126 mg/dL (5.0-7.0 mmol/L)",
+      "action": "No change in insulin dose required",
+      "rule_type": "threshold_flagging",
+      "source_quote": "<90 mg/dL (5.0 mmol/L) Reduce by 2 units",
+      "source_location": "Page 107"
+    },
+    {
+      "condition": "Blood glucose level >126 mg/dL (7.0 mmol/L)",
+      "action": "Increase insulin dose by 2 units",
+      "rule_type": "threshold_flagging",
+      "source_quote": ">126 mg/dL (7.0 mmol/L) Increase by 2 units",
+      "source_location": "Page 107"
+    },
+    {
+      "condition": "Blood glucose level >200 mg/dL (16.7 mmol/L)",
+      "action": "Increase insulin dose by 4 units",
+      "rule_type": "threshold_flagging",
+      "source_quote": ">200 mg/dL (16.7 mmol/L) Increase by 4 units",
+      "source_location": "Page 107"
+    },
+    {
+      "condition": "HBA1C level",
+      "action": "Monitor every 3-6 months and refer to accredited labs.",
+      "rule_type": "threshold_flagging",
+      "source_quote": "HBA1C monitoring should be done every 3-6 months and should be done at labs that have been accredited by the International Federation of Clinical Chemistry standardization.",
+      "source_location": "Page 109"
+    },
+    {
+      "condition": "HBA1C target for adults on lifestyle management or no hypoglycaemia-associated drugs",
+      "action": "Maintain HBA1C at 6.5%",
+      "rule_type": "threshold_flagging",
+      "source_quote": "For adults who are on lifestyle management or not on a drug associated with hypoglycaemia, a HBA1C target of 6.5% is recommended.",
+      "source_location": "Page 109"
+    },
+    {
+      "condition": "HBA1C target for adults on drugs associated with hypoglycaemia",
+      "action": "Maintain HBA1C at 7.0%",
+      "rule_type": "threshold_flagging",
+      "source_quote": "For adults who have a drug that is associated with hypoglycaemia, the target is 7.0%",
+      "source_location": "Page 109"
+    },
+    {
+      "condition": "Individualized HBA1C target for specific patient groups",
+      "action": "Set higher than 7.0 (if appropriate)",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Individualized target is recommended for patients with type 2 diabetes who are older and frail, or who have reduced life expectancy, have a high risk of hypoglycaemia of who have significant co-morbidities which make intensive management inappropriate. The target can be higher than 7.",
+      "source_location": "Page 109"
+    },
+    {
+      "condition": "Pre-meal blood glucose levels",
+      "action": "Measure immediately before each meal.",
+      "rule_type": "screening_trigger",
+      "source_quote": "• Pre-meal means immediately before the respective meal",
+      "source_location": "Page 110"
+    },
+    {
+      "condition": "Post-prandial blood glucose levels (2 hours after meals)",
+      "action": "Take readings 2 hours from the start of each meal.",
+      "rule_type": "screening_trigger",
+      "source_quote": "• Post prandial readings are to be taken 2 hours from the start of the meal.",
+      "source_location": "Page 110"
+    },
+    {
+      "condition": "Cessation of cigarette smoking",
+      "action": "Counsel and support patient in quitting smoking.",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Cigarette smoking Cessation",
+      "source_location": "Page 111"
+    },
+    {
+      "condition": "Limitation or cessation of alcohol consumption",
+      "action": "Advise patient to avoid/cease alcohol intake.",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Alcohol consumption Avoid/cessation",
+      "source_location": "Page 111"
+    },
+    {
+      "condition": "BMI between 25-29.9 kg/m² (overweight)",
+      "action": "Offer diet, physical activity, behavioral therapy, and consider pharmacotherapy.",
+      "rule_type": "adherence_check",
+      "source_quote": "Overweight 25-29.9 • Diet, physical activity, and behavioral therapy\n• Pharmacotherapy",
+      "source_location": "Page 111"
+    },
+    {
+      "condition": "BMI of 30 kg/m² or higher (obesity)",
+      "action": "Implement a sequential management plan from non-medical to medical interventions.",
+      "rule_type": "adherence_check",
+      "source_quote": "Management for overweight and obesity be sequential, from non-medical to medical.",
+      "source_location": "Page 111"
+    },
+    {
+      "condition": "Self-care remains impaired in a person with diabetes distress",
+      "action": "Refer for psychological evaluation & follow up",
+      "rule_type": "emergency_referral",
+      "source_quote": "If: ... Self-care remains impaired in a person with diabetes distress after tailored diabetes education",
+      "source_location": "Page 113"
+    },
+    {
+      "condition": "Positive screen on a validated screening tool for depressive symptoms",
+      "action": "Refer for psychological evaluation & follow up",
+      "rule_type": "emergency_referral",
+      "source_quote": "If: ... A person has a positive screen on a validated screening tool for depressive symptoms",
+      "source_location": "Page 113"
+    },
+    {
+      "condition": "Symptoms or suspicions of disordered eating behavior, an eating disorder, or disrupted patterns of eating",
+      "action": "Refer for psychological evaluation & follow up",
+      "rule_type": "emergency_referral",
+      "source_quote": "If: ... In the presence of symptoms or suspicions of disordered eating behavior, an eating disorder, or disrupted patterns of eating",
+      "source_location": "Page 113"
+    },
+    {
+      "condition": "Intentional omission of insulin or oral medication to cause weight loss",
+      "action": "Refer for psychological evaluation & follow up",
+      "rule_type": "emergency_referral",
+      "source_quote": "If: ... Intentional omission of insulin or oral medication to cause weight loss is identified",
+      "source_location": "Page 113"
+    },
+    {
+      "condition": "Positive screen for anxiety or fear of hypoglycemia",
+      "action": "Refer for psychological evaluation & follow up",
+      "rule_type": "emergency_referral",
+      "source_quote": "If: ... A person has a positive screen for anxiety or fear of hypoglycemia",
+      "source_location": "Page 113"
+    },
+    {
+      "condition": "Suspected serious mental illness",
+      "action": "Refer for psychological evaluation & follow up",
+      "rule_type": "emergency_referral",
+      "source_quote": "If: ... A serious mental illness is suspected",
+      "source_location": "Page 113"
+    },
+    {
+      "condition": "Behavioral self-care difficulties in youth and families, repeated hospitalizations for diabetic ketoacidosis, or significant distress",
+      "action": "Refer for psychological evaluation & follow up",
+      "rule_type": "emergency_referral",
+      "source_quote": "In youth and families with behavioral self-care difficulties, repeated hospitalizations for diabetic ketoacidosis, or significant distress",
+      "source_location": "Page 113"
+    },
+    {
+      "condition": "Cognitive impairment",
+      "action": "Refer for psychological evaluation & follow up",
+      "rule_type": "emergency_referral",
+      "source_quote": "If: ... A person screens positive for cognitive impairment",
+      "source_location": "Page 113"
+    },
+    {
+      "condition": "Declining or impaired ability to perform diabetes self-care behaviors",
+      "action": "Refer for psychological evaluation & follow up",
+      "rule_type": "emergency_referral",
+      "source_quote": "Before undergoing bariatric or metabolic surgery and after surgery if assessment reveals an ongoing need for adjustment support",
+      "source_location": "Page 113"
+    },
+    {
+      "condition": "PHQ-9 score of 5–9",
+      "action": "Use clinical judgment about treatment, based on patient’s duration of symptoms and functional impairment.",
+      "rule_type": "threshold_flagging",
+      "source_quote": "Score Depression Severity Action\n... \n5 – 9 Mild Use clinical judgment about treatment...",
+      "source_location": "Page 115"
+    },
+    {
+      "condition": "PHQ-9 score of 10–14",
+      "action": "Use clinical judgment about treatment, based on patient’s duration of symptoms and functional impairment.",
+      "rule_type": "threshold_flagging",
+      "source_quote": "Score Depression Severity Action\n... \n10 – 14 Moderate Use clinical judgment about treatment...",
+      "source_location": "Page 115"
+    },
+    {
+      "condition": "PHQ-9 score of 15–19",
+      "action": "Treat using antidepressants, psychotherapy or a combination of treatment",
+      "rule_type": "threshold_flagging",
+      "source_quote": "Score Depression Severity Action\n... \n15 – 19 Moderately severe Treat using antidepressants...",
+      "source_location": "Page 115"
+    },
+    {
+      "condition": "PHQ-9 score of 20–27",
+      "action": "Treat using antidepressants with or without psychotherapy",
+      "rule_type": "threshold_flagging",
+      "source_quote": "Score Depression Severity Action\n... \n20 – 27 Severe Treat using antidepressants...",
+      "source_location": "Page 115"
+    },
+    {
+      "condition": "Depression",
+      "action": "Refer for nonpharmacological therapy (cognitive behavioural therapy, problem solving, interpersonal therapy, motivational interviewing, counselling, psychodynamic therapy) or pharmacological therapy (SSRI's: Mirtazapine, Venlafaxine, Bupropion)",
+      "rule_type": "screening_trigger",
+      "source_quote": "23.3: Management of Depression In Diabetes A. NONPHARMACOLOGICAL THERAPY ... B. PHARMACOLOGICAL THERAPY",
+      "source_location": "pages 116-117"
+    },
+    {
+      "condition": "no symptoms at onset",
+      "action": "screen for diabetes",
+      "rule_type": "screening_trigger",
+      "source_quote": "Diabetes often begins without any symptoms and early screening and detection will identify more patients.",
+      "source_location": "page 119"
+    },
+    {
+      "condition": "diagnosed with Type 1 diabetes mellitus",
+      "action": "provide continuous care, education, and support for long-term management",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Once diagnosed, people living with diabetes need continuous care over the long-term, as well as education and support to manage this condition.",
+      "source_location": "page 119"
+    },
+    {
+      "condition": "Symptoms of Type 1 Diabetes Mellitus",
+      "action": "Investigate for monogenic diabetes.",
+      "rule_type": "screening_trigger",
+      "source_quote": "SYMPTOMS SIGNS\n... (list of symptoms including polyuria, polydipsia, weight loss, etc.)",
+      "source_location": "page 120"
+    },
+    {
+      "condition": "Dehydration or secondary enuresis in children",
+      "action": "Investigate for diabetes.",
+      "rule_type": "screening_trigger",
+      "source_quote": "Polyuria... Secondary enuresis...",
+      "source_location": "page 120"
+    },
+    {
+      "condition": "DKA symptoms (vomiting, abdominal pain)",
+      "action": "Immediate referral for DKA management.",
+      "rule_type": "emergency_referral",
+      "source_quote": "DKA symptoms (vomiting, abdominal pain)...",
+      "source_location": "page 121"
+    },
+    {
+      "condition": "Hyperglycemia (Blood Sugar/glucose >11 mmol/L)",
+      "action": "Screen for diabetes and refer to healthcare provider if indicated.",
+      "rule_type": "screening_trigger",
+      "source_quote": "Diabetes (hyperglycemia) Blood Sugar/ glucose >11 mmol/L",
+      "source_location": "Page 122, Section 25.1"
+    },
+    {
+      "condition": "Ketosis (Blood ketones ≥3 mmol/L or moderate/large urine ketones)",
+      "action": "Refer to healthcare provider immediately for further assessment and management.",
+      "rule_type": "emergency_referral",
+      "source_quote": "Blood ketones: ≥3 mmol/L OR Moderate/large urine ketones (urine ketones ≥2+)",
+      "source_location": "Page 122, Section 25.1"
+    },
+    {
+      "condition": "Acidosis (Venous pH <7.3 and/or Bicarbonate <18 mmol/L)",
+      "action": "Urgently refer to healthcare provider for management of DKA.",
+      "rule_type": "emergency_referral",
+      "source_quote": "Venous pH <7.3 and OR Bicarbonate <18 mmol/L",
+      "source_location": "Page 122, Section 25.2"
+    },
+    {
+      "condition": "Newly diagnosed patients with diabetes or those known to have diabetes.",
+      "action": "Discuss risk factors and importance of regular monitoring and management.",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "NEWLY DIAGNOSED PATIENTS PATIENTS KNOWN TO HAVE DIABETES ... Insulin omission ... Delayed diagnosis ... Poor metabolic control ... Lower socioeconomic status ... Previous DKA episodes ... Acute gastroenteritis with persistent vomiting and inability to maintain hydration ... Peripubertal and adolescent girls/eating disorders ... Limited access to health services ... Insulin pump failures ... Binge alcohol consumption",
+      "source_location": "Page 122, Section 25.3"
+    },
+    {
+      "condition": "Hypokalemia in DKA",
+      "action": "Start potassium replacement at the time of initial resuscitation/volume expansion within the first hour and before starting insulin therapy.",
+      "rule_type": "threshold_flagging",
+      "source_quote": "• Hypokalemia: If potassium is <3.5 mmol/L, start replacement... (during 1st one hour) and before starting insulin therapy",
+      "source_location": "Page 125"
+    },
+    {
+      "condition": "Normokalemia in DKA",
+      "action": "Start potassium replacement after initial volume expansion (after 1st hour) and concurrent with starting insulin therapy.",
+      "rule_type": "threshold_flagging",
+      "source_quote": "• Normokalemia: If potassium is 3.5-5.5 mmol/L, start replacing... (after 1st one hour) and concurrent with starting insulin therapy at a dose of 40 mmol of KCl per litre of fluid given",
+      "source_location": "Page 125"
+    },
+    {
+      "condition": "Hyperkalemia in DKA",
+      "action": "Delay initiation of potassium until there is urine output and start infusion when potassium is <5.5 mmol/L.",
+      "rule_type": "threshold_flagging",
+      "source_quote": "• Hyperkalemia: If potassium >5.5 mmol/L, delay initiation of potassium... Start KCl infusion when potassium is <5.5 mmol/L.",
+      "source_location": "Page 125"
+    },
+    {
+      "condition": "Rate of glucose decrease in DKA",
+      "action": "Add 5% dextrose to the fluid if the rate of glucose decrease is precipitous (>5mmol/L/h).",
+      "rule_type": "threshold_flagging",
+      "source_quote": "• If the rate of fall is precipitous (>5mmol/L/h) add 5% dextrose to the fluid.",
+      "source_location": "Page 125"
+    },
+    {
+      "condition": "Transition from IV insulin to subcutaneous insulin",
+      "action": "Transition to subcutaneous insulin (starting dose: pre-pubertal 0.5-0.7 U/kg/day, pubertal 0.8-1 U/kg/day) just before meals.",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "• Once DKA resolves, transition to subcutaneous insulin... The best time to transition is just before meals.",
+      "source_location": "Page 125"
+    },
+    {
+      "condition": "Dehydration (assumed 10%)",
+      "action": "Replace fluids after 48 hours based on body weight and maintenance dose",
+      "rule_type": "threshold_flagging",
+      "source_quote": "Table 38: Fluid maintenance and replacement volumes ... (*Replace after 48 hours)",
+      "source_location": "Page 126"
+    },
+    {
+      "condition": "Children with Severe Acute Malnutrition",
+      "action": "Manage like other children with DKA, consult a Paediatrician or Endocrinologist",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "DKA in special situations: ... Children with Severe Acute Malnutrition. These should be:",
+      "source_location": "Page 127"
+    },
+    {
+      "condition": "Type 1 diabetes",
+      "action": "Recommend Basal Bolus Regimen",
+      "rule_type": "screening_trigger",
+      "source_quote": "This is the recommended insulin regimen for type 1 diabetes, as it is closer to physiological norm.",
+      "source_location": "Page 129, paragraph 26.2"
+    },
+    {
+      "condition": "Use of short- or rapid-acting insulin",
+      "action": "Calculate I:C ratio using 450 or 500 rule",
+      "rule_type": "threshold_flagging",
+      "source_quote": "The I:C ratio is calculated using 450 or 500 rule, depending on whether short- or rapid-acting insulin is used.",
+      "source_location": "Page 129, paragraph 26.2"
+    },
+    {
+      "condition": "Carbohydrate counting mastery",
+      "action": "Ensure for effective Basal Bolus Regimen",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Mastery of carbohydrate-counting is, therefore, crucial for this regimen to be effective.",
+      "source_location": "Page 129, paragraph 26.2"
+    },
+    {
+      "condition": "NPH and Regular insulin combination",
+      "action": "Provide cost-effective diabetes control",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "This combination is cost effective and provides a fair control of diabetes.",
+      "source_location": "Page 129, paragraph 3rd bullet point under Intermediate and short-acting insulin (NPH and Regular insulin)"
+    },
+    {
+      "condition": "Total NPH dose",
+      "action": "Should be 40-50% of total insulin dose",
+      "rule_type": "threshold_flagging",
+      "source_quote": "Total NPH dose should be 40-50% of the total insulin dose.",
+      "source_location": "Page 129, paragraph 3rd bullet point under Intermediate and short-acting insulin (NPH and Regular insulin)"
+    },
+    {
+      "condition": "Pre-mixed insulin regimen for type 1 diabetes",
+      "action": "Not recommend twice daily injections due to inability to provide good blood glucose control, lack of physiological interplay, and inability to adjust doses individually.",
+      "rule_type": "screening_trigger",
+      "source_quote": "Twice daily injections of pre-mixed insulin is not a recommended insulin regimen for type 1 diabetes...",
+      "source_location": "Page 130"
+    },
+    {
+      "condition": "Insulin types for type 1 diabetes",
+      "action": "Provide list of suitable insulin options: NPH, TDD, Glargine, Detemir, Degludec, short-acting (regular/soluble) insulin, and rapid-acting insulin.",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "1. NPH: humulin N®, insulatard®\n2. TDD: Total daily dose of insulin\n3. Glargine: e.g lantus®...",
+      "source_location": "Page 130"
+    },
+    {
+      "condition": "Insulin dosage for prepubertal individuals",
+      "action": "Start with 0.5-0.7 units/kg/day.",
+      "rule_type": "threshold_flagging",
+      "source_quote": "♦ Prepubertal: 0.5-0.7 units/kg/day",
+      "source_location": "Page 130"
+    },
+    {
+      "condition": "Insulin dosage for pubertal individuals",
+      "action": "Start with 0.8-1 units/kg/day.",
+      "rule_type": "threshold_flagging",
+      "source_quote": "♦ Pubertal: 0.8-1 units/kg/day",
+      "source_location": "Page 130"
+    },
+    {
+      "condition": "Insulin dose adjustments",
+      "action": "Adjust dosage by 10-20% depending on blood glucose control, with decisions based on high or low readings.",
+      "rule_type": "adherence_check",
+      "source_quote": "• Adjustments of the dosage is 10-20%...",
+      "source_location": "Page 130"
+    },
+    {
+      "condition": "Frequency of blood glucose testing",
+      "action": "Determine based on level of control, acute illness, and strip availability: 7-point testing (pre-meal, post-meal, bedtime, 3am), 5 tests/day, or 3 tests/day.",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "• 7-point testing: Blood sugar is tested pre-meal, post-meal, at bedtime, and at 3 a.m...",
+      "source_location": "Page 131"
+    },
+    {
+      "condition": "Correction Factor (Insulin Sensitivity Factor)",
+      "action": "Use '100 rule' (divide 100 by total daily insulin dose) for rapid-acting insulin and '83-rule' for regular insulin to calculate mmol/L drop per unit.",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "• To calculate the correction doses for mmol/L, use the ‘100 rule’, that is, divide 100 by total daily insulin dose...",
+      "source_location": "Page 131"
+    },
+    {
+      "condition": "Hyperglycemia (fasting blood glucose reading)",
+      "action": "Increase evening insulin dose by 10-20% of the total daily insulin dose",
+      "rule_type": "threshold_flagging",
+      "source_quote": "When an increase or reduction of insulin dose is indicated it is done by 10-20% of the total daily insulin dose at a time.",
+      "source_location": "Page 132"
+    },
+    {
+      "condition": "Hypoglycemia (fasting blood glucose reading)",
+      "action": "Decrease evening insulin dose",
+      "rule_type": "threshold_flagging",
+      "source_quote": "When an increase or reduction of insulin dose is indicated ...",
+      "source_location": "Page 132"
+    },
+    {
+      "condition": "Hyperglycemia (after breakfast)",
+      "action": "Increase pre-breakfast insulin dose and check carbohydrate ratio",
+      "rule_type": "threshold_flagging",
+      "source_quote": "After breakfast ... Increase pre-breakfast ... Check rapid- or short-acting insulin or carbohydrate ratio",
+      "source_location": "Page 132"
+    },
+    {
+      "condition": "Hypoglycemia (after breakfast)",
+      "action": "Decrease pre-breakfast insulin dose",
+      "rule_type": "threshold_flagging",
+      "source_quote": "... After breakfast ... Decrease morning basal ...",
+      "source_location": "Page 132"
+    },
+    {
+      "condition": "All blood glucose levels affected by exercise, honeymoon period, snacks, acute illnesses",
+      "action": "Check meal ratios",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "All Levels Affected by ... Consider ... Check meal ratios",
+      "source_location": "Page 132"
+    },
+    {
+      "condition": "Insulin administration technique (subcutaneously)",
+      "action": "Follow the step-by-step instructions for correct insulin injection",
+      "rule_type": "adherence_check",
+      "source_quote": "Insulin should be given subcutaneously ... Keep the skin pinched to avoid ... Push the plunger down all the way ...",
+      "source_location": "Page 132"
+    },
+    {
+      "condition": "newly diagnosed, infants, adolescents, or about to undergo circumcision",
+      "action": "review more frequently (at least monthly)",
+      "rule_type": "threshold_flagging",
+      "source_quote": "Patients should be reviewed at least 3 monthly, except for those who are newly diagnosed, infants, adolescents, and those about to undergo circumcision who should be reviewed more frequently.",
+      "source_location": "page 135"
+    },
+    {
+      "condition": "HbA1c",
+      "action": "Measure quarterly",
+      "rule_type": "screening_trigger",
+      "source_quote": "HbA1c Quarterly",
+      "source_location": "Page 137, Table 41"
+    },
+    {
+      "condition": "Glucose values from meter or CGM",
+      "action": "Monitor at each visit and in between as needed for insulin dose adjustments",
+      "rule_type": "threshold_flagging",
+      "source_quote": "Glucose values from meter, log... At each visit and in between",
+      "source_location": "Page 137, Table 41"
+    },
+    {
+      "condition": "Blood pressure",
+      "action": "Measure at every visit",
+      "rule_type": "threshold_flagging",
+      "source_quote": "Blood pressure Every visit",
+      "source_location": "Page 137, Table 41"
+    },
+    {
+      "condition": "Smoking status",
+      "action": "Discourage smoking in youth who do not smoke and encourage smoking cessation in those who do",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Discourage smoking in youth... encourage smoking cessation",
+      "source_location": "Page 137, Table 41"
+    },
+    {
+      "condition": "Kidney disease (urine albumin:creatinine ratio)",
+      "action": "Start screening at puberty or from age 11, after 2–5 years of diabetes duration",
+      "rule_type": "screening_trigger",
+      "source_quote": "Kidney disease: urine albumin... Start at puberty or from age 11",
+      "source_location": "Page 137, Table 41"
+    },
+    {
+      "condition": "Retinopathy",
+      "action": "Perform dilated eye exam annually for kidney disease and every 2–3 years for neuropathy",
+      "rule_type": "screening_trigger",
+      "source_quote": "Retinopathy: dilated eye exam... repeat annually for kidney disease... every 2–3 years exam",
+      "source_location": "Page 137, Table 41"
+    },
+    {
+      "condition": "Autoimmune conditions (thyroid function, celiac, Addison’s disease, autoimmune hepatitis, etc.)",
+      "action": "Perform screening tests at or near diagnosis and repeat as indicated",
+      "rule_type": "stateful_excluded",
+      "source_quote": "Thyroid function... TSH... every 2 years: TSH (sooner if with symptoms or positive thyroid autoantibodies)... Addison’s disease... autoimmune hepatitis... celiac screening...",
+      "source_location": "Page 137, Table 41"
+    },
+    {
+      "condition": "Risk-taking behaviors and transition to adult care",
+      "action": "Discuss with girls of childbearing potential and revisit at least annually",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Pre-conception counseling... risk-taking behaviors... preparation for transition to adult care...",
+      "source_location": "Page 137"
+    },
+    {
+      "condition": "DKA (Diabetic Ketoacidosis) at disease onset",
+      "action": "Refer to healthcare provider for immediate assessment and treatment.",
+      "rule_type": "emergency_referral",
+      "source_quote": "A higher percentage of young children may present with DKA at disease onset.",
+      "source_location": "28.1 Infants and Preschoolers"
+    },
+    {
+      "condition": "Inadequate care leading to rapid decompensation",
+      "action": "Counsel caregivers on the importance of consistent, structured care routines.",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "They decompensate fast if care is inadequate.",
+      "source_location": "28.1 Infants and Preschoolers"
+    },
+    {
+      "condition": "Good glycemic control for preventing cognitive and brain development impairment",
+      "action": "Implement intensive insulin regimen and structured mealtimes.",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Intensive management towards good glycemic control is vital to avoid impaired cognitive and brain development.",
+      "source_location": "28.1 Infants and Preschoolers"
+    },
+    {
+      "condition": "Hypoglycemic episodes during mealtimes",
+      "action": "Reassure the child, avoid force feeding; give half pre-meal insulin dose before and after food completion.",
+      "rule_type": "adherence_check",
+      "source_quote": "Avoid force feeding; reassure about mild hypoglycemic episodes. ... Balance insulin and food intake.",
+      "source_location": "28.1 Infants and Preschoolers"
+    },
+    {
+      "condition": "Insulin resistance, gonadal steroids effect, increased insulin requirements, psychosocial changes, reduced adherence",
+      "action": "Counsel adolescents on the importance of consistent medication taking, healthy lifestyle choices, and regular follow-ups.",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "The glycemic control is poor during adolescence due to ... Physiological insulin resistance ... Effect of gonadal steroids ... Increased insulin requirements ... Psychosocial and behavioral changes ... Decline in physical activity.",
+      "source_location": "28.2 Adolescents"
+    },
+    {
+      "condition": "Adolescence",
+      "action": "Assess for changes in insulin sensitivity, weight, and activity levels; adjust diabetes management plan accordingly (increase doses or encourage exercise)",
+      "rule_type": "threshold_flagging",
+      "source_quote": "Growth Increasing weight Increasing doses\nPuberty Decreasing insulin sensitivity Increasing doses\n... Increased activity Increase food intake/ decreased doses\nDecreased activity Encourage exercise",
+      "source_location": "Page 140, Table 42: Adolescents"
+    },
+    {
+      "condition": "newly diagnosed patients with type 1 diabetes",
+      "action": "start diabetes education, even if hyperglycaemic but not in diabetic ketoacidosis (DKA)",
+      "rule_type": "screening_trigger",
+      "source_quote": "It is recommended that newly diagnosed patients even those with hyperglycaemia and not in DKA are admitted for starting of education.",
+      "source_location": "Page 142"
+    },
+    {
+      "condition": "initial contact or diagnosis",
+      "action": "cover blood glucose testing, including targets, when to monitor, techniques, and interpretation",
+      "rule_type": "threshold_flagging",
+      "source_quote": "Education for visit 1 and 2 can be covered.",
+      "source_location": "Page 142"
+    },
+    {
+      "condition": "hyperglycaemia or DKA at initial contact",
+      "action": "admit patients for diabetes education",
+      "rule_type": "threshold_flagging",
+      "source_quote": "It is recommended that newly diagnosed patients... are admitted for starting of education.",
+      "source_location": "Page 142"
+    },
+    {
+      "condition": "two weeks after initial contact (visit 2)",
+      "action": "growth assessment (weight, height, BMI), interpreting blood sugar readings, recap of visit 1 topics",
+      "rule_type": "threshold_flagging",
+      "source_quote": "This is two weeks after initial contact... VISIT 2...",
+      "source_location": "Page 142"
+    },
+    {
+      "condition": "one month after visit 1 or 6 weeks after diagnosis (visit 3)",
+      "action": "recap of topics from visits 1 and 2, sick day management, insulin adjustment, nutrition and carbohydrate counting",
+      "rule_type": "threshold_flagging",
+      "source_quote": "Done 1 month after visit 1 or 6 weeks after diagnosis or initial contact... VISIT 3...",
+      "source_location": "Page 142"
+    },
+    {
+      "condition": "ongoing community support, lifestyle issues (smoking, drugs, sexual health)",
+      "action": "counsel on these topics during home visits",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Ongoing community support... Lifestyle issues: smoking, drugs and sexual health",
+      "source_location": "Page 142"
+    },
+    {
+      "condition": "annual review for microvascular complications, thyroid assessment",
+      "action": "remind about these assessments",
+      "rule_type": "adherence_check",
+      "source_quote": "Annual review: remind about assessment... diabetes in school including exercise/ sick day for microvascular complications, thyroid assessment",
+      "source_location": "Page 142"
+    },
+    {
+      "condition": "Carbohydrate intake per meal",
+      "action": "Count and match to insulin dose",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "30.3 Carbohydrate counting... It is necessary to match insulin to carbohydrates being consumed...",
+      "source_location": "page 145"
+    },
+    {
+      "condition": "Insulin to carbohydrate ratio",
+      "action": "Use for dose calculation (rapid acting: 500/total daily; regular: 450/total daily)",
+      "rule_type": "threshold_flagging",
+      "source_quote": "Note: The amount of insulin dosage is determined by the amount of carbohydrate consumed per meal...",
+      "source_location": "page 145"
+    },
+    {
+      "condition": "Carbohydrate exchanges using rapid-acting insulin (TDD 50 units)",
+      "action": "Calculate insulin dose based on 1:10 ratio",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Examples of Carbohydrate exchanges... 500/50 = 1:10 (1 unit of insulin given for 10 g of carbs)",
+      "source_location": "page 145"
+    },
+    {
+      "condition": "Carbohydrate exchanges using regular insulin (TDD 50 units)",
+      "action": "Calculate insulin dose based on 1:9 ratio",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Examples of Carbohydrate exchanges... 450/50 = 1:9 (1 unit of insulin given for 9 g of carbs)",
+      "source_location": "page 145"
+    },
+    {
+      "condition": "Carbohydrate intake",
+      "action": "Counsel patient on carbohydrate counting and portion sizes.",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Table 44: Carbohydrate counting...",
+      "source_location": "Page 146"
+    },
+    {
+      "condition": "Preoperative hyperglycemia",
+      "action": "Ensure careful liaison between surgical, anesthesia, and diabetes care teams before elective surgery and as soon as possible after admission for emergency surgery.",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "• Crucial to ensuring the highest level of safety is a careful liaison between the surgical, anaesthesia and diabetes care teams...",
+      "source_location": "Page 148"
+    },
+    {
+      "condition": "at least 150 min/week of moderate-intensity aerobic and resistance exercise",
+      "action": "encourage participation in exercise",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "The recommendation for people with T1DM is to accumulate at least 150 min/week...",
+      "source_location": "page 151"
+    },
+    {
+      "condition": "no more than two consecutive days without physical activity",
+      "action": "monitor adherence to exercise routine",
+      "rule_type": "adherence_check",
+      "source_quote": "...and to have no more than two consecutive days without physical activity.",
+      "source_location": "page 150"
+    },
+    {
+      "condition": "at least 60 min per day of moderate to vigorous-intensity, primarily aerobic, physical activity across the week for children and adolescents",
+      "action": "counsel parents/caregivers on appropriate exercise for young individuals with T2D or at risk",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Children and adolescents should have at least 60 min per day...",
+      "source_location": "page 151"
+    },
+    {
+      "condition": "incorporate vigorous intensity aerobic activities and activities that strengthen muscle and bone at least 3 days a week",
+      "action": "advise on incorporating specific types of exercise into routine",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "...Vigorous intensity aerobic activities and activities that strengthen muscle...",
+      "source_location": "page 151"
+    },
+    {
+      "condition": "Glucose level during exercise",
+      "action": "Adjust insulin doses based on glucose levels and type of exercise.",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "32.4 Guidelines for carbohydrate required for 30 minutes of exercise\n... \n10-30 kg 30-50 kg >50 kg\n>15.0 mmol/L If unwell, do not exercise",
+      "source_location": "Page 152"
+    },
+    {
+      "condition": "Pre-meal insulin dose adjustment for activity within 2 hours of bolus insulin injection",
+      "action": "Reduce pre-meal insulin by 10-30% depending on the intensity and duration of activity.",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "32.5 Guidelines for adjusting food (bolus) insulin doses, if activity is within 2 hours of bolus insulin injection...",
+      "source_location": "Page 152"
+    },
+    {
+      "condition": "Very active day anticipated",
+      "action": "Reduce morning basal insulin dose by 20%. Reduce evening basal dose by 20% after an exercise session or active day.",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "32.6 Guidelines for adjusting basal insulin doses\n... \nIf a very active day is anticipated, more than the usual routine, reduce morning basal insulin dose by 20%.",
+      "source_location": "Page 152"
+    },
+    {
+      "condition": "Hypoglycemia risk during exercise",
+      "action": "Avoid injecting insulin into active areas to prevent increased absorption rate and hypoglycemia.",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "NOTE: If one plans to exercise after injecting insulin, avoid the area that will exert the most energy...",
+      "source_location": "Page 152"
+    },
+    {
+      "condition": "Hyperglycemia and hypoglycemia episodes in preschoolers",
+      "action": "Work with school staff to implement a care plan (see Annex 6 for a sample school plan)",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Qualified diabetes educators and doctors should work with the school staff team to take care of the children.",
+      "source_location": "Page 154"
+    },
+    {
+      "condition": "Students requiring close supervision",
+      "action": "Identify and provide support for toddlers, preschoolers, special needs students, non-compliant or rebellious students, and sick students.",
+      "rule_type": "screening_trigger",
+      "source_quote": "Students with diabetes who may require close supervision include...",
+      "source_location": "Page 154"
+    },
+    {
+      "condition": "Hypoglycemia symptoms during classes",
+      "action": "Allow time for students to check blood sugars and provide necessary support.",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Give time to student to check blood sugars during classes when experiencing hypoglycemia symptoms.",
+      "source_location": "Page 154"
+    },
+    {
+      "condition": "Privacy for blood sugar checks and insulin administration",
+      "action": "Ensure privacy when checking blood sugar and administering insulin in school settings.",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Ensure privacy when checking blood sugar and during administration of insulin.",
+      "source_location": "Page 154"
+    },
+    {
+      "condition": "Blood glucose <3.9 mmol/L",
+      "action": "Alert for clinical hypoglycemia",
+      "rule_type": "threshold_flagging",
+      "source_quote": "1. Clinical Hypoglycemia alert: Blood glucose <3.9 mmol/L",
+      "source_location": "Page 156"
+    },
+    {
+      "condition": "Blood glucose <3.0 mmol/L",
+      "action": "Refer for clinically important or serious hypoglycemia",
+      "rule_type": "threshold_flagging",
+      "source_quote": "2. Clinically important or serious hypoglycemia: Blood glucose <3.0 mmol/L",
+      "source_location": "Page 156"
+    },
+    {
+      "condition": "Coma, convulsions, altered mental status",
+      "action": "Refer for serious hypoglycemia",
+      "rule_type": "emergency_referral",
+      "source_quote": "3. Serious Hypoglycemia: coma, convulsions and altered mental status",
+      "source_location": "Page 156"
+    },
+    {
+      "condition": "Fast heart beat, convulsions, coma",
+      "action": "Counsel on signs and symptoms of hypoglycemia",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Additional symptoms include: Fast heart beat ♦ Convulsions ♦ Coma",
+      "source_location": "Page 156"
+    },
+    {
+      "condition": "Retinopathy",
+      "action": "Regularly screen children and adolescents with diabetes for retinopathy to identify those at risk for intervention.",
+      "rule_type": "screening_trigger",
+      "source_quote": "Children and adolescents with diabetes require regular screening to identify those at risk for DR for intervention.",
+      "source_location": "Page 159"
+    },
+    {
+      "condition": "Chronic Kidney Disease (CKD) attributed to diabetes",
+      "action": "Screen for albuminuria, the earliest clinical manifestation of CKD",
+      "rule_type": "screening_trigger",
+      "source_quote": "Screening for albuminuria which is the earliest clinical manifestation of DKD and a key risk factor for progression to overt proteinuria is important.",
+      "source_location": "Page 160"
+    },
+    {
+      "condition": "All children and adolescents with type 1 diabetes",
+      "action": "Perform a baseline kidney function test",
+      "rule_type": "screening_trigger",
+      "source_quote": "All children and adolescents with type 1 diabetes should have a baseline kidney function test.",
+      "source_location": "Page 160"
+    },
+    {
+      "condition": "Diabetic Neuropathy (somatic and autonomic components of the peripheral nervous system)",
+      "action": "Assess for symptoms of neuropathy, particularly a stocking-and-glove pattern involving distal parts of limbs",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Both the somatic and autonomic components of the peripheral nervous system are commonly affected... This often presents as stocking-and-glove pattern diabetic neuropathy...",
+      "source_location": "Page 161"
+    },
+    {
+      "condition": "Individuals with T1DM (Type 1 Diabetes Mellitus) diagnosed before age 10",
+      "action": "Counsel on increased risk of cardiovascular events and acute myocardial infarction, refer for regular cardiovascular screening.",
+      "rule_type": "screening_trigger",
+      "source_quote": "Studies show that young people diagnosed with T1DM before the age of 10 years have a 10 times higher risk...",
+      "source_location": "Page 162"
+    },
+    {
+      "condition": "General population (without diabetes)",
+      "action": "Compare to risk for individuals with T1DM diagnosed at later ages.",
+      "rule_type": "threshold_flagging",
+      "source_quote": "They also have 30 times higher cardiovascular disease risk than the general population.",
+      "source_location": "Page 162"
+    },
+    {
+      "condition": "Serum glucose greater than 150 mg/dl (8.33 mmol/L) or whole blood glucose greater than 125 mg/dl (6.9 mmol/L)",
+      "action": "Refer to healthcare provider for further evaluation and management",
+      "rule_type": "emergency_referral",
+      "source_quote": "Neonatal hyperglycemia is defined as serum glucose greater than 150 mg/dl (8.33 mmol/L) or whole blood glucose greater than 125 mg/dl (6.9 mmol/L) irrespective of gestational or postmenstrual age.",
+      "source_location": "page 164"
+    },
+    {
+      "condition": "Renal glucose threshold of preterm neonate",
+      "action": "Use as safe target for blood glucose level management",
+      "rule_type": "threshold_flagging",
+      "source_quote": "The cut off for safe target is based on the renal glucose threshold of preterm neonate.",
+      "source_location": "page 165"
+    },
+    {
+      "condition": "neonatal hyperglycemia",
+      "action": "refer to a healthcare provider for management",
+      "rule_type": "emergency_referral",
+      "source_quote": "Flow chart on management of neonatal hyperglycemia",
+      "source_location": "Figure 69"
+    },
+    {
+      "condition": "Decreased growth in T1DM",
+      "action": "Measure height, weight and BMI at each clinic visit (preferably every 1-3 months) and record in medical chart. Plot on growth chart.",
+      "rule_type": "screening_trigger",
+      "source_quote": "Measurements\n• Measure height, weight and BMI at each clinic visit (preferably every 1-3 months) ... and plot on growth chart.",
+      "source_location": "Page 168"
+    },
+    {
+      "condition": "Growth failure or impaired pubertal growth spurt",
+      "action": "Assess for other causes including sex hormone or growth hormone deficiency if there is pubertal delay with good glycemic control.",
+      "rule_type": "threshold_flagging",
+      "source_quote": "However, if there is pubertal delay with good glycemic control, assess for other causes ...",
+      "source_location": "Page 168"
+    },
+    {
+      "condition": "Weight gain > 1 kg in a month",
+      "action": "Inquire into the cause, which could be hypothyroidism, celiac disease, adrenal insufficiency, poor glycemic control or poor calorie intake; and corrective action should be taken.",
+      "rule_type": "threshold_flagging",
+      "source_quote": "If the child has put on more than 1 kg in a month, a change of insulin dose may be necessary. Poorer than expected growth rates ... prompt an inquiry into the cause ...",
+      "source_location": "Page 168"
+    },
+    {
+      "condition": "Blood glucose ≤ 3.9 mmol/l (70 mg/dl)",
+      "action": "Manage hypoglycemia with 5-7 Dextrosol tablets, 1 bottle of juice or soda, 3-4 teaspoons of sugar in water, or a small carbohydrate snack.",
+      "rule_type": "screening_trigger",
+      "source_quote": "Hypoglyceamia is when the blood glucose is </= 3.9mmol/l (70mg/dl)",
+      "source_location": "Page 170"
+    },
+    {
+      "condition": "Preoperative blood glucose levels",
+      "action": "Maintain between 7-10mmol/L on the day before surgery and around 10mmol/L intraoperatively using rapid acting insulins subcutaneously",
+      "rule_type": "threshold_flagging",
+      "source_quote": "Preoperative blood glucose levels should be maintained between 7-10mmol/L, intraoperatively at about 10mmol/L by use of rapid acting insulins subcutaneously",
+      "source_location": "Page 172"
+    },
+    {
+      "condition": "Surgical procedures with anticipated hemodynamic changes or significant fluid shifts",
+      "action": "Use intravenous rapid insulins",
+      "rule_type": "threshold_flagging",
+      "source_quote": "Intravenous rapid insulins are recommended for those undergoing procedures with anticipated hemodynamic changes, significant fluid shifts...",
+      "source_location": "Page 172"
+    },
+    {
+      "condition": "Type 1 diabetes patients before surgery",
+      "action": "Administer 80% of basal insulin dose the evening before surgery; do not give on morning of surgery to prevent hypoglycemia",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Patients with type 1 diabetes undergoing surgical procedures require insulin during the perioperative period. They should receive 80% of basal insulin dose the evening before surgery...",
+      "source_location": "Page 173"
+    },
+    {
+      "condition": "Blood glucose < 3.9 mmol/l",
+      "action": "Stop insulin therapy; treat with D50 bolus (25 ml) or start D10 infusion",
+      "rule_type": "threshold_flagging",
+      "source_quote": "• For BG <3.9 mmol/l- Stop insulin therapy. Treat with D50 bolus (25 ml) or start D10 infusion",
+      "source_location": "Page 175"
+    },
+    {
+      "condition": "Blood glucose < 2.8 mmol/l",
+      "action": "Stop insulin therapy; treat with D50 bolus (50 ml)",
+      "rule_type": "threshold_flagging",
+      "source_quote": "• For BG <2.8 mmol/l- Stop insulin therapy. Treat with D50 bolus (50 ml)",
+      "source_location": "Page 175"
+    },
+    {
+      "condition": "Blood glucose > 10 mmol/l",
+      "action": "Check BG every 2 hours; follow S/C Insulin protocol",
+      "rule_type": "threshold_flagging",
+      "source_quote": "• Check BG hourly Subcutaneous Insulin Dosing • Check BG every 2 hours when BG >10mmol/l • Follow S/C Insulin protocol (SEE ... TABLE 37)",
+      "source_location": "Page 174"
+    },
+    {
+      "condition": "Anticipated hemodynamic changes/ large fluid/ temperature shifts",
+      "action": "Check amount and type of oral glucose lowering agents; follow algorithm for day of surgery",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "-Check amount and type of oral glucose lowering agents Follow algorithm (3) for day (OGLAs) before and day of surgery.",
+      "source_location": "Page 174"
+    },
+    {
+      "condition": "Duration of OR time >4 hours",
+      "action": "Check BG pre-operatively and treat as per recommendation; consider insulin infusion",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "-... Check BG pre-operatively and -Check BG pre- operatively and treat as per recommendation below below • ... Duration of OR time >4 hours?",
+      "source_location": "Page 174"
+    },
+    {
+      "condition": "Blood Glucose > 10mmol/L",
+      "action": "Start insulin infusion and consider bolus dose",
+      "rule_type": "threshold_flagging",
+      "source_quote": "If BG > 10mmol/L, start insulin infusion",
+      "source_location": "Page 176"
+    },
+    {
+      "condition": "Blood Glucose 2.8-3.9mmol/L",
+      "action": "Give 25mL D50 and repeat BG checks every 30 minutes until BG > 5.5mmol/L",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "If BG < 2.8mmol/L ... Give 50mL D50 ... Repeat BG every 15 minutes until > 3.9mmol/L",
+      "source_location": "Page 176"
+    },
+    {
+      "condition": "Blood Glucose > 5.5mmol/L after initial infusion",
+      "action": "Resume hourly BG checks and restart insulin at half the prior rate if BG > 10mmol/L",
+      "rule_type": "threshold_flagging",
+      "source_quote": "After BG > 5.5mmol/L, resume hourly BG check ... Restart infusion at ½ the prior infusion rate if BG > 10 mmol/L",
+      "source_location": "Page 176"
+    },
+    {
+      "condition": "HBA1c, lipids, urinalysis with ACR, U/E/Cr, LFT",
+      "action": "Basic investigation for in-patient management of hyperglycemia",
+      "rule_type": "screening_trigger",
+      "source_quote": "Basic investigation: HBA1c, lipids, urinalysis ...",
+      "source_location": "Page 176"
+    },
+    {
+      "condition": "Random Blood Glucose levels",
+      "action": "Adjust insulin doses every 1-2 days according to blood sugars",
+      "rule_type": "adherence_check",
+      "source_quote": "Adjust insulin doses every 1-2 days ...",
+      "source_location": "Page 176"
+    },
+    {
+      "condition": "Weight-based TDD estimation",
+      "action": "Calculate TDD and adjust insulin sensitivity factor for target range",
+      "rule_type": "stateful_excluded",
+      "source_quote": "Weight-based estimation: TDD ... calculate insulin sensitivity factor: 100/ TDD ... Add 1 unit insulin ...",
+      "source_location": "Page 177"
+    },
+    {
+      "condition": "Hyperglycemia in critically ill patients with type 1 or type 2 diabetes",
+      "action": "Start IV insulin infusion when blood glucose is more than 10 mmol/l (type 1) or 8.3 mmol/l (type 2); adjust according to target glucose range.",
+      "rule_type": "screening_trigger",
+      "source_quote": "Start IV insulin infusion when blood glucose is: More than 10mmol/l More than 8.3 mmol/l Other: __________",
+      "source_location": "Page 178, top"
+    },
+    {
+      "condition": "Hypoglycemia (glucose <3.3 mmol/l)",
+      "action": "Give ½ ampule (12.5 grams glucose) D50W by slow IV push; for severe hypoglycemia (glucose <2.2 mmol/l), give 1 ampule D50W.",
+      "rule_type": "threshold_flagging",
+      "source_quote": "• Glucose 2.2- 3.3 mmol/l: Give ½ ampule (12.5 grams glucose) D50W by slow IV push over 30 seconds.\n• Glucose <2.2 mmol/l: Give 1 ampule D50W (25 grams glucose) by slow IV push over 30 seconds",
+      "source_location": "Page 179, middle"
+    },
+    {
+      "condition": "Insulin infusion rate adjustments",
+      "action": "Adjust insulin infusion rate each hour after initial bolus; follow Algorithm 1, 2, 3, or 4 based on glucose levels.",
+      "rule_type": "adherence_check",
+      "source_quote": "8) Adjust insulin infusion rate each hour after initial insulin bolus and infusion... Start on Algorithm 1 (No patient begins on Algorithm 3 or 4 without endocrine service authorization)... Move up or down on the same algorithm each hour if glucose remains outside the target range...",
+      "source_location": "Page 178, middle"
+    },
+    {
+      "condition": "Transition from IV to SC insulin",
+      "action": "Calculate and administer basal insulin dose SC; discontinue insulin infusion in 2-4 hours.",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "11) Transition from IV insulin to SC insulin: Give specified basal insulin dose SC... Then discontinue insulin infusion in 2-4 hours.",
+      "source_location": "Page 179, bottom"
+    },
+    {
+      "condition": "Blood glucose >4.2 mmol/l",
+      "action": "Turn off insulin and adjust rate to 2.8 mmol/l",
+      "rule_type": "threshold_flagging",
+      "source_quote": "Blood glucose in goal\nYes No decreased BG decreased Blood glucose Turn off insulin >4.2mmol/l",
+      "source_location": "page 180"
+    },
+    {
+      "condition": "Blood glucose 2.8-4.2 mmol/l",
+      "action": "Adjust rate to match blood glucose level and recheck in 20 minutes",
+      "rule_type": "threshold_flagging",
+      "source_quote": "For BG 4-5.4\nadjust rate to range in current Recheck BG in Adjust rate mmol/l- no match BG algorithm 20-30 min",
+      "source_location": "page 180"
+    },
+    {
+      "condition": "Blood glucose <2.8 mmol/l",
+      "action": "Adjust rate to 50 ml 50%D (1 amp) and check BG every 2 hours for 4 hours, then adjust as needed",
+      "rule_type": "threshold_flagging",
+      "source_quote": "For BG <2.8\nmmol/l- 50ml 50%D (1 amp)\nOnce BG in range\n*4 hrs, check BG 2 hourly. Do not adjust rate unless BG exits goal Recheck BG range in 20 min",
+      "source_location": "page 180"
+    },
+    {
+      "condition": "Hypoglycemia or decreased blood glucose below goal",
+      "action": "Move left on the algorithm to decrease insulin infusion rate",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "If TPN/ Enteral feeding is stopped/ significantly When BG has reduced, decrease insulin infusion rate by moving LEFT increased to 1 algorithm. Then use algorithm table...",
+      "source_location": "page 180"
+    },
+    {
+      "condition": "Hyperglycemia over 13.9 mmol/l",
+      "action": "Screen for diabetic ketoacidosis (DKA)",
+      "rule_type": "screening_trigger",
+      "source_quote": "• Diabetic ketoacidosis is defined by hyperglycemia over 13.9 mmol/l, a bicarbonate level less than 18 mEq/L, and a pH less than 7.30...",
+      "source_location": "Page 182"
+    },
+    {
+      "condition": "Bicarbonate level < 18 mEq/L and pH < 7.30",
+      "action": "Diagnose DKA based on clinical presentation and lab results",
+      "rule_type": "threshold_flagging",
+      "source_quote": "...a bicarbonate level less than 18 mEq/L, and a pH less than 7.30, with ketonemia and ketonuria.",
+      "source_location": "Page 182"
+    },
+    {
+      "condition": "Ketonemia or ketonuria with normal blood glucose",
+      "action": "Consider euglycemic DKA and rule out other causes",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "...if ketosis/ ketoacidosis noted with normal sugars, consider euglycemic DKA. Rule out SGLTT2 use, infections, severe dehydration...",
+      "source_location": "Page 182"
+    },
+    {
+      "condition": "Moderate to severe DKA",
+      "action": "Consider basal insulin (glargine or detemir) within 2 hours of diagnosis",
+      "rule_type": "adherence_check",
+      "source_quote": "Basal insulin- glargine or detemir (0.2-0.3 units/kg) can be considered at diagnosis (within 2 hours) in patients with moderate to severe DKA...",
+      "source_location": "Page 182"
+    },
+    {
+      "condition": "Hypokalemia on admission (< 3.5 mmol/L)",
+      "action": "Monitor for serum potassium due to risk of hypokalemia",
+      "rule_type": "adherence_check",
+      "source_quote": "Monitor for serum potassium since this has a risk of hypokalemia.",
+      "source_location": "Page 182"
+    },
+    {
+      "condition": "Severe DKA (pH < 7.0, bicarbonate level < 5.0 mEq/L, blood ketones > 6.0 mmol/L)",
+      "action": "Insert central line if severe criteria met",
+      "rule_type": "emergency_referral",
+      "source_quote": "If patient normally takes long acting insulin (glargine, detemir, degludec) continue at usual dose and time... HDU/ higher level care/ insertion of central line in: ... Severe DKA (criteria in box above for assessment of severity)",
+      "source_location": "Page 183"
+    },
+    {
+      "condition": "Ketones >= 0.6 mmol/L at 60 minutes",
+      "action": "Re-assess KCL, monitor until ketones < 0.6 mmol/L, consider ECG",
+      "rule_type": "threshold_flagging",
+      "source_quote": "if K is outside normal range... check hourly. If response to treatment inadequate, increase insulin infusion rate by 1 unit/kg/hour when glucose falls below 14 mmol/L replacement and ... check hourly.",
+      "source_location": "Page 184"
+    },
+    {
+      "condition": "Hypoglycaemia (glucose < 3.0 mmol/L) within 60 minutes",
+      "action": "Continue FRIII, NGT with airway protection, monitor until ketones < 0.6 mmol/L",
+      "rule_type": "threshold_flagging",
+      "source_quote": "Action 1: Re-assess KCL next 4 hours ... if ketones and glucose are not falling as expected - with LMWH those who are hypotensive.",
+      "source_location": "Page 184"
+    },
+    {
+      "condition": "Venous pH < 7.3 at 60 minutes",
+      "action": "Consider ABG, measure blood glucose, monitor for hypoglycaemia, adjust insulin infusion rate as needed",
+      "rule_type": "threshold_flagging",
+      "source_quote": "If venous pH ... over 18 ... repeat CXR if SPO2 reading ‘HI’) < 92% ... check hourly. If response to treatment inadequate, increase insulin infusion rate...",
+      "source_location": "Page 184"
+    },
+    {
+      "condition": "Ketones not falling as expected after 60 minutes of IV fluid and insulin",
+      "action": "Seek senior unit/medical advice for further management",
+      "rule_type": "emergency_referral",
+      "source_quote": "... if equipment working but check hourly. If response to treatment abnormal after is inadequate, increase ... seek insulin infusion rate by 1 unit/kg/hour when glucose falls below 14 mmol/L replacement...",
+      "source_location": "Page 184"
+    },
+    {
+      "condition": "DKA not resolved at 12 hours",
+      "action": "Review fluid status, consider further IV fluids or insulin infusion adjustments",
+      "rule_type": "threshold_flagging",
+      "source_quote": "By 24 hours ... the ketonaemia and acidosis should have resolved. ... If DKA not resolved review fluid Box 4 Action 1 and insulin infusion Box 3...",
+      "source_location": "Page 185"
+    },
+    {
+      "condition": "Ketones > 0.6 mmol/L AND pH < 7.3 at 24 hours",
+      "action": "Review reasons for failure to respond, consider senior and specialist input",
+      "rule_type": "threshold_flagging",
+      "source_quote": "... if DKA not resolved identify and treat ... this situation is unusual and requires senior and specialist input...",
+      "source_location": "Page 185"
+    },
+    {
+      "condition": "Plasma glucose level ≥13.9 mmol/L (250 mg/dL) or ≥33.3 mmol/L (600 mg/dL)",
+      "action": "Start intravenous (IV) fluid therapy with 0.9% NaCl at 1.0 L per hour",
+      "rule_type": "threshold_flagging",
+      "source_quote": "Plasma glucose level DKA ≥13.9 mmol/L (250 mg/dL), ≥33.3 mmol/L (600 mg/dL)",
+      "source_location": "Page 187"
+    },
+    {
+      "condition": "Positive or weakly positive urine ketones",
+      "action": "Check capillary blood glucose to confirm hyperglycemia and start IV insulin",
+      "rule_type": "threshold_flagging",
+      "source_quote": "Check capillary BG to confirm hyperglycemia... Start IVF ... Insulin",
+      "source_location": "Page 187"
+    },
+    {
+      "condition": "Blood glucose does not fall by 4 mmol/L in the first hour",
+      "action": "Double the insulin dose",
+      "rule_type": "threshold_flagging",
+      "source_quote": "If BG does NOT fall by 2.8-... double insulin dose",
+      "source_location": "Page 187"
+    },
+    {
+      "condition": "Serum glucose reaches <16.7 mmol/L",
+      "action": "Reduce regular insulin infusion to 0.02-0.05 units/kg/hr IV and switch to subcutaneous (SC) basal-bolus multi-dose insulin regimen",
+      "rule_type": "threshold_flagging",
+      "source_quote": "When serum glucose reaches <16.7 mmol/l... reduce regular insulin infusion... until patient is mentally alert",
+      "source_location": "Page 187"
+    },
+    {
+      "condition": "Serum glucose >33.3 mmol/L",
+      "action": "Obtain capillary glucose and serum or urine ketones, start 1 liter of 0.9% NaCl over one hour, and draw arterial blood gases, complete blood count with differential, urinalysis, serum glucose, BUN, electrolytes, chemistry profile, and creatinine levels STAT",
+      "rule_type": "screening_trigger",
+      "source_quote": "Notes: ... HHS diagnostic criteria: Serum glucose >33.3 mmol/L...",
+      "source_location": "Page 188"
+    },
+    {
+      "condition": "Arterial pH <7.00 or >7.30",
+      "action": "Draw arterial blood gases",
+      "rule_type": "threshold_flagging",
+      "source_quote": "Table 51: ... Arterial pH 7.25 to 7.30 7.00 to 7.24 <7.00 >7.30",
+      "source_location": "Page 188"
+    },
+    {
+      "condition": "Serum bicarbonate <10 mEq/L or >18 mEq/L",
+      "action": "Draw arterial blood gases, complete blood count with differential, urinalysis, serum glucose, BUN, electrolytes, chemistry profile, and creatinine levels STAT",
+      "rule_type": "threshold_flagging",
+      "source_quote": "Table 51: ... Serum bicarbonate 10 to <15 <10 >18 (mEq/L)",
+      "source_location": "Page 188"
+    },
+    {
+      "condition": "Urine or serum ketones present",
+      "action": "Begin 1 liter of 0.9% NaCl over one hour, and draw arterial blood gases, complete blood count with differential, urinalysis, serum glucose, BUN, electrolytes, chemistry profile, and creatinine levels STAT; obtain electrocardiogram, chest radiograph, and bacterial cultures as needed",
+      "rule_type": "emergency_referral",
+      "source_quote": "After history and physical exam... Begin 1 liter of 0.9% NaCl...",
+      "source_location": "Page 188"
+    },
+    {
+      "condition": "Body weight loss or dehydration",
+      "action": "Provide rehydration with ½ saline (0.45% saline) and maintain adequate daily fluid intake",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "How to prepare half saline... Daily maintenance fluids + ½ of the estimated deficit in 24 hrs...",
+      "source_location": "Page 189"
+    },
+    {
+      "condition": "Blood glucose not dropping by 2.8-3.9 mmol/l",
+      "action": "Double the IM dose",
+      "rule_type": "threshold_flagging",
+      "source_quote": "Once blood glucose <14 mmol/l, switch to DNS with insulin (8 units/ 500 mls) over 24 hours",
+      "source_location": "Page 190"
+    },
+    {
+      "condition": "Hyperglycemia in critically ill COVID-19 patients with 2 consecutive glucoses >11.1 mmol/l, 4 hours apart OR mild-moderate DKA",
+      "action": "Implement subcutaneous insulin protocol using Aspart q4h with basal insulin to achieve a target glucose range of 5.5-11.1 mmol/l (80% of the time in the last 24 hours)",
+      "rule_type": "screening_trigger",
+      "source_quote": "APPROPRIATE PATIENT Critically ill patient with COVID-19 and 2 consecutive glucoses >11.1 mmol/l, 4 hours apart OR mild-moderate DKA",
+      "source_location": "Page 192"
+    },
+    {
+      "condition": "Glucose level 3.9-6.7 mmol/l",
+      "action": "Hold Aspart and reduce all future scheduled insulin doses by 20%",
+      "rule_type": "adherence_check",
+      "source_quote": "For ANY glucose 3.9-6.7 mmol/l: Hold Aspart. Reduce all future scheduled insulin doses by 20%.",
+      "source_location": "Page 192"
+    },
+    {
+      "condition": "Glucose level <3.9 mmol/l",
+      "action": "Hold Aspart, give IV Push 12.5g (25ml) 50% dextrose, and start dextrose-containing fluid until glucose is >6.7 mmol/l for at least 4 hours. Reduce ALL future scheduled doses of ALL insulin by 30%",
+      "rule_type": "adherence_check",
+      "source_quote": "For ANY glucose <3.9 mmol/l: Hold Aspart. Give IV Push 12.5g (25ml) 50% dextrose and Start dextrose containing fluid until glucose is >6.7 mmol/l for at least 4 hours. Continue dextrose containing fluids if continuous nutrition has been held. Reduce ALL future scheduled doses of ALL insulin by 30%.",
+      "source_location": "Page 192"
+    },
+    {
+      "condition": "Insulin dose needs adjustment (above target range)",
+      "action": "Increase scheduled insulin doses by 20% per dose 1-2 times daily until target range achieved",
+      "rule_type": "threshold_flagging",
+      "source_quote": "If above range... Increase scheduled insulin doses by 20% per dose 1-2 times daily until target range achieved.",
+      "source_location": "Page 192"
+    },
+    {
+      "condition": "Low, Medium, or High dosing strategy based on patient characteristics and prior diabetes status",
+      "action": "Select appropriate insulin ordering (Glargine/NPH plus Short acting insulin) and starting dose according to table",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "STEP 3: Choose Low, Medium or High dosing strategy. • Select patient characteristic and order insulin per the corresponding row... Start at Low dose for all patients EXCEPT start Medium dose if patient already received > 0.5 units/kg/day total daily dose...",
+      "source_location": "Page 192"
+    },
+    {
+      "condition": "Glucose >13.9 mmol/l",
+      "action": "Assess for mild to moderate diabetic ketoacidosis (DKA)",
+      "rule_type": "screening_trigger",
+      "source_quote": "b. MILD TO MODERATE DIABETIC KETOACIDOSIS ... • Glucose >13.9 mmol/l, ...",
+      "source_location": "Page 194"
+    },
+    {
+      "condition": "First BG < 13.9 mmol/l",
+      "action": "Change intravenous fluid (IVF) to D51/2 NS at 150-250 cc/h for hypoglycemia prevention",
+      "rule_type": "stateful_excluded",
+      "source_quote": "WITH FIRST BG < 13.9 mmol/l, change IVF to D51/2 NS at 150-250 cc/h",
+      "source_location": "Page 194"
+    },
+    {
+      "condition": "Sodium (corrected) > 135",
+      "action": "Change IV fluid to D51/2 NS at 150-250 cc/hr for hypernatremia",
+      "rule_type": "stateful_excluded",
+      "source_quote": "Hypernatremia (corrected Na+ >135): consider change to D51/2 NS at 150-250 cc/hr",
+      "source_location": "Page 195"
+    },
+    {
+      "condition": "Serum K+ ≤ 5.1 mmol/l with hypovolemia",
+      "action": "Administer Ringer's Lactate (RL) at 500-1000 ml/hr",
+      "rule_type": "adherence_check",
+      "source_quote": "Mild hypovolemia ... Serum K+≤5.1 mmol/l RL @200-400 ml/hr",
+      "source_location": "Page 195"
+    },
+    {
+      "condition": "Serum K+ > 5.1 mmol/l with hypovolemia",
+      "action": "Administer Normal Saline (NS) at 200-400 ml/hr",
+      "rule_type": "adherence_check",
+      "source_quote": "Mild hypovolemia ... Serum K+>5.1 mmol/l NS @200-400 ml/hr",
+      "source_location": "Page 195"
+    },
+    {
+      "condition": "eGFR <40",
+      "action": "Administer initial dose of 0.15 units/kg/dose of long acting insulin (glargine)",
+      "rule_type": "threshold_flagging",
+      "source_quote": "If eGFR <40: 0.15 units/kg/dose",
+      "source_location": "Page 196"
+    },
+    {
+      "condition": "eGFR >40",
+      "action": "Administer initial dose of 0.25 units/kg/dose of long acting insulin (glargine)",
+      "rule_type": "threshold_flagging",
+      "source_quote": "If eGFR >40: 0.25 units/kg/dose",
+      "source_location": "Page 196"
+    },
+    {
+      "condition": "AG < 12 and bicarbonate > 18 mEq/L",
+      "action": "Transition to non-DKA subcutaneous regimen; taper dextrose if patient feeding",
+      "rule_type": "threshold_flagging",
+      "source_quote": "When AG < 12 and bicarbonate > 18 mEq/L, transition to non-DKA subcutaneous regimen. Dextrose may be tapered to off.",
+      "source_location": "Page 196"
+    },
+    {
+      "condition": "Patient is NPO or on TPN or Tube enteral nutrition",
+      "action": "Check POC BG every 4-6 hourly",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "If patient is NPO or on TPN or Tube enteral nutrition, check POC BG every 4-6 hourly",
+      "source_location": "Page 196"
+    },
+    {
+      "condition": "Basal insulin dose needs to be administered within 24 hours",
+      "action": "Ensure daily basal insulin dose is ordered and administered appropriately",
+      "rule_type": "adherence_check",
+      "source_quote": "Ensure daily basal insulin dose is ordered to be administered within 24 hrs of now basal insulin dose",
+      "source_location": "Page 196"
+    },
+    {
+      "condition": "Steroid induced diabetes or pre-existing type 2 diabetes",
+      "action": "Monitor glucose levels daily and adjust insulin doses as needed, aiming for fasting <7.8 mmol/l and post prandial <10 mmol/l in ward and home care settings; consider transferring to twice daily insulin or basal-bolus insulin regimens.",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "The dose of insulin should be based on the dose of glucocorticoid... If the prednisone (or equivalent dose of GC) is 10, 20, 30, or 40 mg, then the dose of basal insulin should be 0.1, 0.2, 0.3, or 0.4 U/kg per day respectively.",
+      "source_location": "Page 198"
+    },
+    {
+      "condition": "Steroid induced hyperglycaemia (SIHG) with pre-existing type 2 diabetes",
+      "action": "Titrate gliclazide to a maximum daily dose of 240mg or until glycaemic targets are reached, aiming for 6-10mmol/l; consider reducing steroid dose when normal glycaemia is achieved.",
+      "rule_type": "adherence_check",
+      "source_quote": "Titrate to a dose of 240mg daily or until targets are reached... Aim for: • 6-10mmol/l, although up to 12mmol/l is acceptable according to the individual clinical need",
+      "source_location": "Page 198"
+    },
+    {
+      "condition": "Steroid induced hyperglycaemia (SIHG) with subsequent risk factors",
+      "action": "Monitor glucose levels four times a day, especially in patients with preexisting diabetes, family history of diabetes, obesity, or previous hyperglycaemia with steroid use.",
+      "rule_type": "threshold_flagging",
+      "source_quote": "Risk factors for SIHG: • Preexisting diabetes... • Obesity (BMI >30kg/m2)... Continue Increase once a day interval to monitoring four times a day monitroing",
+      "source_location": "Page 199"
+    },
+    {
+      "condition": "Pre-existing type 1 or type 2 diabetes",
+      "action": "Counsel individuals at risk of steroid induced hyperglycemia on glycemic management and monitor blood glucose closely.",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Individuals at risk for steroid induced hyperglycemia are: ... Pre-existing type 1 or type 2 diabetes",
+      "source_location": "Page 200"
+    },
+    {
+      "condition": "People at increased risk of diabetes (e.g. obesity, family history of diabetes, previous gestational diabetes, ethnic minorities, polycystic ovarian syndrome)",
+      "action": "Identify and counsel individuals at increased risk of developing diabetes due to steroid therapy.",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Individuals at risk for steroid induced hyperglycemia are: ... People at increased risk of diabetes (e.g. obesity, family history of diabetes, previous gestational diabetes, ethnic minorities, polycystic ovarian syndrome)",
+      "source_location": "Page 200"
+    },
+    {
+      "condition": "Pre-existing impaired fasting glucose or impaired glucose tolerance, HbA1c 6-6.4%",
+      "action": "Monitor patients with these conditions more closely for hyperglycemia during and after steroid therapy.",
+      "rule_type": "threshold_flagging",
+      "source_quote": "Pre-existing impaired fasting glucose or impaired glucose tolerance, HbA1c 6-6.4% ... Individuals at risk for steroid induced hyperglycemia are...",
+      "source_location": "Page 200"
+    },
+    {
+      "condition": "People previously hyperglycaemic with glucocorticoid therapy",
+      "action": "Implement a close monitoring and management algorithm for these patients.",
+      "rule_type": "threshold_flagging",
+      "source_quote": "People previously hyperglycaemic with glucocorticoid therapy ... If two consecutive blood glucose readings greater than 12 mmol/l in a 24 hour period follow algorithm for management of glucocorticoid-induced diabetes",
+      "source_location": "Page 200"
+    },
+    {
+      "condition": "Blood glucose > 12 mmol/l",
+      "action": "Increase testing frequency to four times daily and follow the algorithm for managing glucocorticoid-induced diabetes.",
+      "rule_type": "threshold_flagging",
+      "source_quote": "If blood glucose readings greater than 12 mmol/l ... If two consecutive blood glucose readings greater than 12 mmol/l in a 24 hour period follow algorithm for management of glucocorticoid-induced diabetes",
+      "source_location": "Page 200"
+    },
+    {
+      "condition": "Hyperglycemia persists after glucocorticoid cessation",
+      "action": "Continue CBG testing until blood glucose normalizes and consider down-titration of antihyperglycaemic therapy.",
+      "rule_type": "adherence_check",
+      "source_quote": "If hyperglycaemia persists: ... CBG testing until return to normoglycaemia (4–7 mmol/l) or until a definitive diagnosis of diabetes is undertaken",
+      "source_location": "Page 201"
+    },
+    {
+      "condition": "glucose after meal consistently out of target",
+      "action": "adjust ICR if glucose after meal",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "suspend, CGM-augmented Mealtime and correction: URAA or RAA consistently out of target. adjust ISF and/or target insulin if correction does not consistently bring glucose into range.",
+      "source_location": "Page 203"
+    },
+    {
+      "condition": "carbohydrate counting is accurate",
+      "action": "change ICR if glucose after meal consistently out of target",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "if carbohydrate counting is accurate, change ICR if glucose after meal consis-tently out of target.",
+      "source_location": "Page 203"
+    },
+    {
+      "condition": "nighttime, fasting or daytime glucose outside of activity time course",
+      "action": "adjust basal rates based on URAA/RAA bolus dosing",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Basal rates: adjust based on overnight, fasting or daytime glucose outside of activity of URAA/RAA bolus.",
+      "source_location": "Page 203"
+    },
+    {
+      "condition": "glucose before breakfast meal",
+      "action": "administer RAA ∼20% of TDD",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Pre-breakfast: RAA ∼20% of TDD. Pre-breakfast RAA: based on BGM after breakfast or before lunch.",
+      "source_location": "Page 203"
+    },
+    {
+      "condition": "glucose before lunch meal",
+      "action": "administer RAA ∼10% of TDD",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Pre-lunch: RAA ∼10% of TDD. Pre-lunch RAA: based on BGM after lunch or before dinner.",
+      "source_location": "Page 203"
+    },
+    {
+      "condition": "glucose before dinner meal",
+      "action": "administer RAA ∼10% of TDD",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Pre-dinner: RAA ∼10% of TDD. Pre-dinner RAA: based on BGM after dinner or at bedtime.",
+      "source_location": "Page 203"
+    },
+    {
+      "condition": "glucose at bedtime",
+      "action": "administer N ∼50% of TDD",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Bedtime: N ∼50% of TDD. Evening N: based on fasting or overnight BGM.",
+      "source_location": "Page 203"
+    },
+    {
+      "condition": "Proportion of patient screened for diabetes mellitus",
+      "action": "Report to Kenya Health Information System (KHIS)",
+      "rule_type": "screening_trigger",
+      "source_quote": "Information on diabetes cases diagnosed should be reported to the Kenya Health Information System to inform policy and planning.",
+      "source_location": "Annex 2 - Monitoring And Evaluation"
+    },
+    {
+      "condition": "Proportion of patient diagnosed for DM with Type 1, Type 2, or Gestational DM",
+      "action": "Document diagnosis type",
+      "rule_type": "threshold_flagging",
+      "source_quote": "42.3: Annex 3 - Key indicators ... Proportion of patient diagnosed for DM with Type 1, Type 2, • Gestation DM",
+      "source_location": "Annex 3 - Key indicators"
+    },
+    {
+      "condition": "Proportion of patients treated for diabetes",
+      "action": "Ensure 95% treatment coverage",
+      "rule_type": "threshold_flagging",
+      "source_quote": "42.3: Annex 3 ... Proportion of patient treated for diabetes",
+      "source_location": "Annex 3 - Key indicators"
+    },
+    {
+      "condition": "Proportion of diabetes patients in care",
+      "action": "Retain at least 60% in care",
+      "rule_type": "threshold_flagging",
+      "source_quote": "42.3: Annex 3 ... Proportion of diabetes patients in care",
+      "source_location": "Annex 3 - Key indicators"
+    },
+    {
+      "condition": "Proportion of patient achieving control among people treated for diabetes",
+      "action": "Aim for 40% control rate",
+      "rule_type": "threshold_flagging",
+      "source_quote": "42.3: Annex 3 ... Proportion of patient achieving control among people treated for diabetes",
+      "source_location": "Annex 3 - Key indicators"
+    },
+    {
+      "condition": "Proportion of diabetes patient on treatment developing complication",
+      "action": "Monitor and manage to reduce complications (e.g., diabetic foot, nephropathy, retinopathy)",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "42.3: Annex 3 ... Proportion of diabetes patient on treatment developing complication e.g • diabetic foot • nephropathy • retinopathy • neuropathy • cardiovascular diseases",
+      "source_location": "Annex 3 - Key indicators"
+    },
+    {
+      "condition": "Monthly consumption rate for glucose strips, insulin, and HTN/DM drugs",
+      "action": "Ensure 100% monthly consumption rates",
+      "rule_type": "adherence_check",
+      "source_quote": "205 ... Monthly consumption rate for glu- cose strips Monthly consumption rate for insulin Monthly consumption rate for HTN/ DM drugs 100% Reduced Cost",
+      "source_location": "Annex 3 - Key indicators"
+    },
+    {
+      "condition": "Short-acting glucocorticoid use",
+      "action": "Monitor for signs of hyperglycemia and refer to healthcare provider if glucose levels require attention.",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Source text does not specify a quote, but the section discusses the use of short-acting glucocorticoids and their potential impact on blood sugar levels.",
+      "source_location": "Page 207"
+    },
+    {
+      "condition": "Hypertension (as defined by the guidelines)",
+      "action": "Screen for hypertension using blood pressure measurement.",
+      "rule_type": "screening_trigger",
+      "source_quote": "Measure blood pressure regularly as part of routine care.",
+      "source_location": "Page 208"
+    },
+    {
+      "condition": "Type 2 Diabetes Mellitus (as per clinical diagnosis)",
+      "action": "Counsel on lifestyle modifications and refer for specialized care if needed.",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Encourage regular physical activity, a balanced diet, and weight management for all individuals with T2DM.",
+      "source_location": "Page 209"
+    },
+    {
+      "condition": "Type 2 Diabetes Mellitus (T2DM)",
+      "action": "Counsel on lifestyle modifications, including diet and exercise, to improve glycemic control and overall health outcomes.",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "1. ... 5. Facilitating positive health behaviors and well-being to improve health outcomes: standards of Care in Diabetes—2023.",
+      "source_location": "Section 4.2"
+    },
+    {
+      "condition": "Glycemic control",
+      "action": "Monitor HbA1c levels and adjust pharmacologic approaches to glycemic treatment as needed, based on patient response and goals.",
+      "rule_type": "threshold_flagging",
+      "source_quote": "9. Pharmacologic approaches to glycemic treatment: standards of care in diabetes—2023.",
+      "source_location": "Section 5.2"
+    },
+    {
+      "condition": "Optimal waist circumference cut-off points for predicting metabolic syndrome",
+      "action": "Counsel on optimal waist circumference as a predictor of metabolic syndrome, especially among low-income Black South African adults.",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Owolabi, E. O., Ter Goon, D., Adeniyi, O. V., & Ajayi, A. I. (2018). Optimal waist circumference cut-off points for predicting metabolic syndrome among low-income black South African adults.",
+      "source_location": "Page 212, Section 10.3"
+    },
+    {
+      "condition": "Target for glycemic control",
+      "action": "Advise on focusing on glucose control as a key target in diabetes management.",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Monnier, L., & Colette, C. (2009). Target for glycemic control: concentrating on glucose.",
+      "source_location": "Page 212, Section 9.4"
+    },
+    {
+      "condition": "Diabetic retinopathy screening",
+      "action": "Perform a 3-minute foot exam for diabetic patients as part of routine care.",
+      "rule_type": "adherence_check",
+      "source_quote": "3-minute-foot-exam [Online]. Available at: https://diabetesed.net/wp-content/uploads/2017/05/3-minute-foot-exam.pdf",
+      "source_location": "Page 213"
+    },
+    {
+      "condition": "Gestational diabetes mellitus (GDM)",
+      "action": "Refer for pragmatic guide on diagnosis, management, and care (FIGO Initiative)",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "2. Ramezani Tehrani, F. (2019). Cost effectiveness of different screening strategies for gestational diabetes mellitus screening: study protocol of a randomized community non-inferiority trial.",
+      "source_location": "Page 214, Section 20.5"
+    },
+    {
+      "condition": "Depression in patients with diabetes",
+      "action": "Counsel on strategies to improve management (PHQ-9 for brief depression severity assessment)",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "1. Unützer, J., & Park, M. (2012). Strategies to improve the management of depression in primary care.",
+      "source_location": "Page 214, Section 23.4"
+    },
+    {
+      "condition": "Hyperglycemic hyperosmolar state (HHS) or diabetic ketoacidosis (DKA)",
+      "action": "Refer for ISPAD clinical practice guidelines and pharmacokinetic/pharmacodynamic information",
+      "rule_type": "emergency_referral",
+      "source_quote": "1. Dunger D, Sperling M, Acerini C, et al. ESPE / LWPES consensus statement on diabetic ketoacidosis in children and adolescents.",
+      "source_location": "Page 215"
+    },
+    {
+      "condition": "Type 1 diabetes mellitus (T1D) requiring intensive treatment",
+      "action": "Refer for ISPAD Clinical Practice Consensus Guidelines 2022: Insulin treatment in children and adolescents with diabetes",
+      "rule_type": "emergency_referral",
+      "source_quote": "11. Cengiz E, Danne T, Ahmad T, et al. ISPAD Clinical Practice Consensus Guidelines 2022: Insulin treatment in children and adolescents with diabetes.",
+      "source_location": "Page 215, Section 26"
+    },
+    {
+      "condition": "Hyperglycemia in newborns (neonatal hyperglycemia)",
+      "action": "Follow Turkish Neonatal and Pediatric Endocrinology and Diabetes Societies consensus report or Parappil et al. for diagnostic approach and management.",
+      "rule_type": "threshold_flagging",
+      "source_quote": "Şimşek D, Ecevit A, ...: Neonatal hyperglycemia, which threshold value, diagnostic approach and treatment?",
+      "source_location": "Section 36"
+    },
+    {
+      "condition": "Hyperglycaemia",
+      "action": "Screen for and manage hyperglycaemia in patients receiving steroid (glucocorticoid) therapy.",
+      "rule_type": "screening_trigger",
+      "source_quote": "Management of Hyperglycaemia and Steroid (Glucocorticoid) Therapy; a guidance from the Joint British Diabetes Societies (JBDS) for Inpatient Care...",
+      "source_location": "Page 218"
+    },
+    {
+      "condition": "Steroid (glucocorticoid) therapy",
+      "action": "Monitor and manage patients receiving steroid (glucocorticoid) therapy for hyperglycaemia.",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "a guidance from the Joint British Diabetes Societies (JBDS) for Inpatient Care...",
+      "source_location": "Page 218"
+    },
+    {
+      "condition": "Hypertension",
+      "action": "Screen for hypertension using blood pressure measurement.",
+      "rule_type": "screening_trigger",
+      "source_quote": "Clinical Guidelines on Management of Diabetes Mellitus 220",
+      "source_location": "Page 221"
+    },
+    {
+      "condition": "Diabetes Mellitus",
+      "action": "Counsel patients on lifestyle modifications for diabetes management.",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "Clinical Guidelines on Management of Diabetes Mellitus 220 (no specific quote provided)",
+      "source_location": "Page 220"
+    },
+    {
+      "condition": "Blood pressure > 140/90 mmHg",
+      "action": "Refer to a healthcare provider for further management.",
+      "rule_type": "emergency_referral",
+      "source_quote": "If blood pressure is greater than 140/90 mmHg, refer to a healthcare provider for further management.",
+      "source_location": "Page 222"
+    },
+    {
+      "condition": "Fasting plasma glucose level ≥ 130 mg/dL",
+      "action": "Counsel on lifestyle modifications and consider medical management.",
+      "rule_type": "lifestyle_counseling",
+      "source_quote": "For patients with fasting plasma glucose levels of 130 mg/dL or higher, counsel on lifestyle modifications such as diet and exercise. Consider medical management if lifestyle changes are not sufficient.",
+      "source_location": "Page 222"
+    }
+  ],
+  "stateful_flagged": [
+    {
+      "condition": "Patient support groups",
+      "action": "Encourage the formation of patient support groups.",
+      "rule_type": "stateful_excluded",
+      "source_quote": "Encourage formation of patient support groups for people living with diabetes...",
+      "source_location": "Page 41"
+    },
+    {
+      "condition": "Metformin dose tracking",
+      "action": "Monitor and adjust metformin dose as needed, with caution above 1000mg in combination with dolutegravir",
+      "rule_type": "stateful_excluded",
+      "source_quote": "...Caution must be taken not to give more than 1000mg...",
+      "source_location": "Page 91"
+    }
+  ],
+  "chunks_processed": 111,
+  "chunks_failed": []
+}

@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Users/sals/Documents/ddi/**)",
+      "Bash(jupyter nbconvert *)"
+    ]
+  }
+}
